@@ -1,0 +1,32 @@
+name: Skill proposal
+description: Propose a new skill before writing it.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The real table problem
+      description: What went wrong, or took too long, at your table or in your prep? Describe what happened, not the feature you want.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: What the skill would read and produce
+      description: Which notes it reads, and what it gives back to the GM.
+    validations:
+      required: true
+  - type: textarea
+    id: systems
+    attributes:
+      label: Game systems
+      description: Which systems have you used this with, or would you? Would it still work with a different system? Skills that need one system's rules don't belong in this repository.
+    validations:
+      required: true
+  - type: textarea
+    id: never
+    attributes:
+      label: What it must never do
+      description: For example, edit notes, invent canon, or make rulings.
+    validations:
+      required: false
