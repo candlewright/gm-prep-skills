@@ -4,6 +4,10 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## Unreleased
 
+### Changed
+
+- Security reports now go through GitHub's private vulnerability reporting. See SECURITY.md.
+
 ### Added
 
 - `continuity-check` skill, draft (0.1.0). Revised after its first benchmark runs: a recipe for listing what the new material assumes, a rule that a rumor needs a source, and a clearer scoped read.

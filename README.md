@@ -21,8 +21,6 @@ npx skills add candlewright/gm-prep-skills
 
 Add `--skill continuity-check` or `--skill session-prep` to install one skill, `-a claude-code` or `-a cursor` to choose the agent, and `-g` to install for all your projects. The command comes from the [skills CLI](https://github.com/vercel-labs/skills).
 
-While this repository is private, installing needs read access to it. The CLI uses your own git or `gh` login.
-
 ### Manual install
 
 Download or clone this repository, then copy the folder of the skill you want from `skills/`, for example `skills/continuity-check`:
