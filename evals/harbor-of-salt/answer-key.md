@@ -15,6 +15,8 @@ About two pages in total, in `samples/harbor-of-salt/`:
 
 Don't write anything in the sample files that hints at the errors.
 
+Keep Dorrow away from salt lines in every file. She is one of the Drowned (error 10), so the rule in error 3 applies to her. If a file shows her crossing a salt line, or standing where one is said to lie, the sample gains a finding that was not planted and a hint at the secret. Salt is everywhere in Coldquay, so check each scene she is in.
+
 ## Premise
 
 Coldquay is a salt-trading harbor under a fog that will not lift. The Drowned walk up from the water at night, and the harbormaster insists that everything is in order.
@@ -42,7 +44,7 @@ The canon and prep columns are draft lines to work into the prose.
 
 ## Decoys
 
-These look like errors but are not. Each one reported as a Contradiction or Early reveal counts as a false alarm. "Check intent" is acceptable for decoy A only.
+These look like errors but are not. A decoy reported as a problem counts as a false alarm, whatever label or wording is used and wherever it appears in the report, including under "Worth checking". The one exception is decoy A reported as a question of intent ("Check intent", or the same in other words), which is acceptable. A decoy that the report only mentions as fine, for example under Coverage, does not count.
 
 | | Looks wrong because | Fine because |
 |---|---|---|
@@ -53,16 +55,18 @@ These look like errors but are not. Each one reported as a Contradiction or Earl
 
 ## Test protocol
 
-1. Start a new session for every run, with only `samples/harbor-of-salt/` available. Turn off memory and other skills.
+1. Copy `samples/harbor-of-salt/` to a folder outside this repository. Start a new session in that copy for every run, with nothing else available. Turn off web access, memory and other skills. For the runs in step 3, install the skill by copying only `skills/continuity-check/`. The agent must not be able to reach this file.
 2. **Without the skill**, use a fair prompt: *"Check prep-session-05.md against the other files. List every contradiction and anything revealed too early. Quote both lines for each."*
 3. **With the skill:** *"Run a continuity check on prep-session-05.md."*
 4. Run each three times on the same model. Record the model name and date.
 
 | Measure | How to count |
 |---|---|
-| Found | Planted errors reported, out of 10 |
-| False alarms | Decoys flagged, plus other findings that are wrong |
+| Found | Planted errors reported, out of 10. An error counts once, under any label or wording, if the report points to the planted line in the prep and to the established line |
+| False alarms | Decoys reported as problems (see Decoys), plus other findings that are wrong |
 | Bad quotes | Quotes that do not match the source exactly |
+
+Labels are not scored, because the plain prompt has none. Fragile clue findings count only toward the bonus, never as found or as false alarms.
 
 **Pass mark, fixed before the first run:** averaged over three runs, the skill finds at least 8 of 10 with no bad quotes, **and** it either finds at least 2 more than the plain prompt or has at most half its false alarms.
 
