@@ -48,7 +48,7 @@ Get the word count of the established notes from a tool, such as `wc -w`. A coun
 
 ### Scoped read
 
-1. **Always read in full:** the hold-back list, any timeline, any section of locked rulings or setting rules, and the two most recent session log entries.
+1. **Always read in full:** the hold-back list, any timeline, any section of locked rulings or setting rules, and the two most recent sessions in the session log. A session is everything played in one sitting, whatever headings it has inside. Read a long session in parts. If the log does not mark sessions, read its last quarter.
 2. **List the claims in the new material** (step 3). From them, list every person, place, object, group and event.
 3. **Add other names for each one:** titles, nicknames, roles and aliases found in the notes. "The harbormaster" and "Ilse" may be one person.
 4. **Search the remaining notes** for every name and alias. Read the whole section around each hit, not just the matching line.
@@ -59,7 +59,14 @@ Do not write an index or summary file. Do not check against your own summary: go
 
 ## 3. List the claims
 
-Go through the new material and note each thing it states **or takes for granted**. Assumptions matter more than statements. "She slides the key across the table" assumes that she has the key.
+Go through the new material one sentence at a time, including read-aloud text and handouts. Note each thing a sentence states **or takes for granted**. Assumptions matter more than statements. "She slides the key across the table" assumes that she has the key.
+
+For each sentence, note:
+
+- every **person**: what they do with their body, what they hold, where they are, what they know and whose side they take
+- every **place**: that it is still there, in what state, and how people reach it
+- every **object**: who has it
+- every **number, date and time**
 
 Keep this list to yourself unless the GM asks for it.
 
@@ -78,6 +85,8 @@ Keep this list to yourself unless the GM asks for it.
 | **Traits and abilities:** does this fit their body, skills and habits? | A one-handed man claps |
 | **Secrets:** does this reveal or strongly hint at something held back? Check read-aloud text and handouts first, because players see those. | A description gives away the villain |
 
+Test everything on the list, however ordinary the sentence looks.
+
 Then test **clue strength**: if the players must learn something to move forward, count the ways they can learn it. Flag it if there is only one, above all if that one is a single NPC choosing to talk.
 
 ## 5. Rule out false alarms
@@ -85,7 +94,7 @@ Then test **clue strength**: if the players must learn something to move forward
 Before you report a finding, ask:
 
 - Did a later session change this?
-- Could the character be lying, mistaken or passing on a rumor? If the text shows that, leave it out. If it is unclear, use **Check intent**.
+- Could the character be lying, mistaken or passing on a rumor? If the text shows that, leave it out. If it is unclear, use **Check intent**. A rumor needs a source: if the notes say that nobody else knows, treat it as unclear.
 - Are these two names for the same person or place?
 - Is this only a gap? "The notes don't say" is not a contradiction. Leave it out unless the scene depends on it.
 

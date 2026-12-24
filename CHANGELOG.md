@@ -6,7 +6,8 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ### Added
 
-- `continuity-check` skill, first draft (0.1.0). Not yet benchmarked.
-- Harbor of Salt benchmark outline and answer key.
+- `continuity-check` skill, draft (0.1.0). Revised after its first benchmark runs: a recipe for listing what the new material assumes, a rule that a rumor needs a source, and a clearer scoped read.
+- Harbor of Salt benchmark outline and answer key, and the results of the first runs in `evals/harbor-of-salt/results.md`.
+- Harbor of Salt sample notes for trying `continuity-check` and for its benchmark: a short version in `samples/harbor-of-salt/` and one with a 31,000-word session log in `samples/harbor-of-salt-long/`.
 - Repository docs, issue forms, and CI that validates skills and checks Markdown links.
 - CODEOWNERS for the `admins` team, which approves and merges pull requests.

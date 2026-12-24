@@ -4,13 +4,13 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early draft, not yet benchmarked.** Nothing here has been scored against a test sample yet. Expect missed problems and false alarms.
+> **Status: early draft.** `continuity-check` has been run against one sample scenario on two models, and its wording was tuned on that same sample. It has not passed its own benchmark yet: see [the results](evals/harbor-of-salt/results.md), which contain spoilers for the sample. Expect missed problems and false alarms on your own notes.
 
 ## Skills
 
 | Skill | What it does | Status |
 |---|---|---|
-| [continuity-check](skills/continuity-check/SKILL.md) | Checks new prep against your existing notes. Reports contradictions, secrets revealed too early and clues with a single source, quoting both sides. | Drafted, not tested |
+| [continuity-check](skills/continuity-check/SKILL.md) | Checks new prep against your existing notes. Reports contradictions, secrets revealed too early and clues with a single source, quoting both sides. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/results.md) |
 | session-prep | Planned. | Not started |
 
 ## Install
@@ -35,6 +35,8 @@ Download or clone this repository, then copy the `skills/continuity-check` folde
 Open your agent in your notes folder and ask:
 
 > Run a continuity check on prep-session-05.md against the rest of this folder.
+
+To try it without your own notes, copy [samples/harbor-of-salt](samples/harbor-of-salt) to a folder of its own and ask the same thing there.
 
 The report comes back in the chat. Each finding quotes both sides and suggests the smallest fix:
 
