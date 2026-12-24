@@ -75,3 +75,5 @@ If both versions score 9 or 10, the sample is too easy to show anything. Go to t
 ## Long version
 
 Same errors, same decoys, but `session-log.md` grows to at least 20,000 words of ordinary play with the established lines spread through it. This is the version that tests the scoped read. Check that the filler creates no new contradictions.
+
+It is in `samples/harbor-of-salt-long/`, with a session log of about 31,500 words. Results of both versions are in [results.md](results.md).
