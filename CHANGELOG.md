@@ -11,6 +11,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ### Added
 
+- `npc-maker` skill, draft (0.1.0): creates an NPC who fits the GM's notes, without stats, and lists every fact it adds to the canon. Its checklist and first results are in `evals/harbor-of-salt/`.
 - `continuity-check` skill, draft (0.1.0). Revised after its first benchmark runs: a recipe for listing what the new material assumes, a rule that a rumor needs a source, and a clearer scoped read.
 - `session-prep` skill, draft (0.1.0): a one-page brief of a session built from the GM's own notes, with a source for every item. Its checklist and first results are in `evals/harbor-of-salt/`.
 - Harbor of Salt benchmark outline and answer key, and the results of the first runs in `evals/harbor-of-salt/results.md`.
