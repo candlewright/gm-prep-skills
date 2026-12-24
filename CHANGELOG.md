@@ -11,6 +11,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ### Added
 
+- The repository is now a Claude plugin, so all the skills can be added at once in Claude on the web, on desktop and in Claude Code. See Install in the README.
 - `session-wrapup` skill, draft (0.1.0): turns typed notes, a transcript or the GM's memory of a session into a log entry, with up to five questions before the final version. Its checklist and first results are in `evals/harbor-of-salt/`, and the two accounts it was tested on in `samples/harbor-of-salt-session-5/`.
 - `faction-moves` skill, draft (0.1.0): offers three things an existing faction might do before the next session, each with signs, a weak point and a consequence. Its checklist and first results are in `evals/harbor-of-salt/`.
 - `npc-maker` skill, draft (0.1.0): creates an NPC who fits the GM's notes, without stats, and lists every fact it adds to the canon. Its checklist and first results are in `evals/harbor-of-salt/`.

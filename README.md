@@ -18,6 +18,23 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 
 ## Install
 
+### Claude on the web, desktop or mobile
+
+1. In Claude, open **Plugins** in the sidebar, or **Customize > Plugins**.
+2. Choose **Add > Add marketplace** and enter `candlewright/gm-prep-skills`.
+3. Add the **gm-prep-skills** plugin. It brings all the skills.
+4. Start a chat, attach your notes and ask for what you need, as under [Use](#use).
+
+If the skills do not run, check in **Settings > Capabilities** that code execution and file creation is on. On a work or school account, an admin may have to allow plugins. The skills were tested in Claude Code, not yet on the web.
+
+### Claude Code
+
+```
+/plugin install gm-prep-skills --marketplace candlewright/gm-prep-skills
+```
+
+### Cursor and other agents
+
 ```sh
 npx skills add candlewright/gm-prep-skills
 ```
@@ -33,7 +50,7 @@ Download or clone this repository, then copy the folder of the skill you want fr
 
 ## Use
 
-Open your agent in your notes folder and ask:
+Open your agent in your notes folder, or attach your notes to a chat, and ask:
 
 > Run a continuity check on prep-session-05.md against the rest of this folder.
 

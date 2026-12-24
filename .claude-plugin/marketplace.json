@@ -1,0 +1,15 @@
+{
+  "name": "candlewright",
+  "description": "Open skills for tabletop RPG game masters",
+  "owner": {
+    "name": "Candlewright",
+    "url": "https://github.com/candlewright"
+  },
+  "plugins": [
+    {
+      "name": "gm-prep-skills",
+      "source": "./",
+      "description": "Continuity and prep tools for human game masters of any tabletop RPG. Early drafts: check what they give you."
+    }
+  ]
+}

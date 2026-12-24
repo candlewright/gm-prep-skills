@@ -1,0 +1,12 @@
+{
+  "name": "gm-prep-skills",
+  "description": "Continuity and prep tools for human game masters of any tabletop RPG. Checks notes for contradictions, briefs a session, writes up a session log, and proposes NPCs and faction moves.",
+  "author": {
+    "name": "Candlewright",
+    "url": "https://github.com/candlewright"
+  },
+  "homepage": "https://github.com/candlewright/gm-prep-skills",
+  "repository": "https://github.com/candlewright/gm-prep-skills",
+  "license": "MIT",
+  "keywords": ["ttrpg", "game-master", "campaign-notes", "session-prep", "worldbuilding"]
+}
