@@ -8,6 +8,8 @@ This project has one maintainer with limited time. Small, focused changes are th
 2. Wait for a reply. A skill belongs here only if it would still work with a different game system.
 3. Open a pull request that follows [AGENTS.md](AGENTS.md).
 
+Only members of the admins team approve and merge pull requests.
+
 ## Validate
 
 You need Python 3.11 or later and Node.js 20 or later. On Windows, run the loop in Git Bash.
