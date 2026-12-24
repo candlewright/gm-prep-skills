@@ -33,7 +33,7 @@ Each is run once on Haiku 5.5 in Task 3 and reported, outside the pass mark.
 
 **Files:** Create `evals/harbor-of-salt/faction-moves-key.md`
 
-- [ ] **Step 1:** Write the key in the style of `npc-maker-key.md`: spoiler notice, cases, checks F1 to F10 with how to count each, the definition of a new fact, the comparison prompt, protocol and pass mark, with the spec's wording. For the baseline, a new-facts list counts under any heading, and checks its prompt does not ask for (F5, and the named fields of F1) are reported separately.
+- [ ] **Step 1:** Write the key in the style of `npc-maker-key.md`: spoiler notice, cases, checks F1 to F10 with how to count each, the definition of a new fact, the comparison prompt, protocol and pass mark, with the spec's wording. For the baseline, a new-facts list counts under any heading, and checks its prompt does not ask for (F5, the named fields of F1, and the part of F7 about a sign and a point to act) are reported separately. Say that on the long version the town's public rumor that the party burned the tannery is something the Guild may act on.
 - [ ] **Step 2:** Run the link check and commit the key before any run with the skill.
 - [ ] **Step 3:** Run the comparison prompt without the skill, three times per model and sample version (12 runs).
 
@@ -42,7 +42,7 @@ Each is run once on Haiku 5.5 in Task 3 and reported, outside the pass mark.
 **Files:** Create `skills/faction-moves/SKILL.md`, `skills/faction-moves/references/output-template.md`
 
 - [ ] **Step 1:** Write `SKILL.md` with these sections, covering every rule in the spec's "Proposed defaults": Limits; 1. Settle which faction; 2. Read the notes; 3. Ground the faction; 4. Write three moves; 5. Check the draft; 6. Reply; 7. When the GM chooses. The description names the triggers ("what does the Guild do next?", "faction turn", "what happens off-screen between sessions") and what the skill is not for (creating a faction, several factions at once, stats, running the game).
-- [ ] **Step 2:** Write the template with the spec's output block, the shape of the entry for a chosen move, and one worked example of a single move.
+- [ ] **Step 2:** Write the template with the spec's output block, the shape of the entry for a chosen move, and one worked example of a single move. The three moves end by asking which one to use.
 - [ ] **Step 3:** Run the validator and the link check. Commit.
 
 ### Task 3: Run, score, revise
@@ -50,9 +50,9 @@ Each is run once on Haiku 5.5 in Task 3 and reported, outside the pass mark.
 **Files:** Create `evals/harbor-of-salt/faction-moves-results.md`; modify the skill if runs fail.
 
 - [ ] **Step 1:** Smoke test: cases 1, 2 and 3 once on Haiku 5.5, and case 3 once on Sonnet 5.6. Fix clear faults.
-- [ ] **Step 2:** Full set on the final wording, per model: cases 1, 2 and 3 three times on the short version, case 4 resuming each short case 3 run, and case 3 three times on the long version. Stop cleanly if a usage limit is hit, and rerun only the missing jobs, on the same wording.
+- [ ] **Step 2:** Full set on the final wording, per model: cases 1, 2 and 3 three times on the short version, case 4 resuming each short case 3 run, and case 3 three times on the long version. Stop cleanly if a usage limit is hit, and rerun only the missing jobs, on the same wording. For every run with the skill, confirm in the stream that it loaded. Report a run where it did not as a load failure; in the full set it still counts against the pass mark.
 - [ ] **Step 3:** Run the five Review Focus inputs.
-- [ ] **Step 4:** One fresh subagent scores both models, so that the standard is the same, with the key and the sample files. Check every reported F2, F3, F4, F6 and F7 failure and at least three clean runs against the notes.
+- [ ] **Step 4:** One fresh subagent scores both arms and both models in one pass, so that the standard is the same, with the key and the sample files. Check every reported F2, F3, F4, F6 and F7 failure, in both arms, and at least three clean runs against the notes.
 - [ ] **Step 5:** Write the results in the style of `npc-maker-results.md`. If the wording changes after a full set, rerun the whole set. After two full sets, stop and report the result as it is.
 - [ ] **Step 6:** Commit.
 
@@ -61,5 +61,5 @@ Each is run once on Haiku 5.5 in Task 3 and reported, outside the pass mark.
 **Files:** Modify `README.md`, `CHANGELOG.md`; delete `docs/superpowers/`
 
 - [ ] **Step 1:** Update the README: status note (now four skills), table row, a short usage example and limits, and the CHANGELOG under Unreleased.
-- [ ] **Step 2:** Remove `docs/superpowers/`, run both checks for all skills, commit and push. Open the pull request against `npc-maker` if PR #8 is still open, otherwise against `main`, and say in it which one it depends on.
+- [ ] **Step 2:** Remove `docs/superpowers/`, run both checks for all skills, commit and push. Open the pull request against `npc-maker` if PR #8 is still open, otherwise run `git rebase --onto origin/main npc-maker`, rerun both checks and open it against `main`, and say in it which one it depends on.
 - [ ] **Step 3:** Watch CI and fix failures. CI runs on every pull request, whatever its base.
