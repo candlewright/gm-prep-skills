@@ -9,8 +9,7 @@
 
 ## How to report
 
-- **Once this repository is public:** use "Report a vulnerability" on the Security tab, or go to <https://github.com/candlewright/gm-prep-skills/security/advisories/new>.
-- **Until then:** open an issue that says only "security report". Don't include details. The maintainer will arrange a private channel.
+Use "Report a vulnerability" on the Security tab, or go to <https://github.com/candlewright/gm-prep-skills/security/advisories/new>. The report is private. Don't open a public issue for a security problem.
 
 Include the skill name, the agent and model you used, and the smallest made-up note text that triggers the problem. Don't send real campaign notes.
 
