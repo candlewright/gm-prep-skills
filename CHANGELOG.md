@@ -7,6 +7,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 ### Changed
 
 - Security reports now go through GitHub's private vulnerability reporting. See SECURITY.md.
+- CONTRIBUTING.md states the review rule on `main`: a pull request, passing CI and an approval from the admins team.
 
 ### Added
 
