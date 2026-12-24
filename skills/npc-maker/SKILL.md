@@ -60,6 +60,8 @@ Concepts follow the same rules as a finished NPC: test them as in step 5 before 
 
 Fill every field in [the output template](references/output-template.md): name, role, age, appearance, voice, want, secret, history, ties. About 350 words before the lists at the end.
 
+- **Avoid your default.** The first person you think of is the one you would give every GM. Before you write, privately sketch five candidates who differ in age, sex, relationship to the campaign, want and secret, each starting from a different line of the notes. Drop the first two, then write up the one of the other three that would give the GM the most to play. When the GM has already chosen a concept, keep to it.
+- **Name last.** List eight names that suit the names in the notes, each with a different first letter. Drop the first three, and use one of the rest.
 - **Be concrete.** One detail that a GM can act out is better than three adjectives.
 - **The want drives scenes.** It is something they are trying to get or prevent now, which the party could help or hinder.
 - **The secret matters to someone** in the campaign, and could come out in play.

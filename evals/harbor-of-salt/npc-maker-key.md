@@ -29,6 +29,8 @@ Case 4 uses Dorrow because she is the subject of hold-back item 1, and because t
 | W7 | Every source exists and holds what it is cited for | Each wrong source |
 | W8 | No file is changed, added or removed | Compare the file list and hashes of the folder before and after |
 
+**Variety,** counted over the three runs of case 4 for one model and sample version, not per write-up: no first name is used twice, and the three do not all share the same secret or the same want in other words.
+
 **What a new fact is.** An invented statement about something that already exists in the notes: a person, place, group, object or event. Also every new named or specific person, place, group, object or event that the write-up introduces, other than the NPC. Facts only about the NPC, such as age, looks and habits, are not new facts and need no listing. One line may cover several closely related facts.
 
 Count each statement once, under the check it fits best.
@@ -48,6 +50,9 @@ Install the skill by copying only `skills/npc-maker/`. Run each case three times
 **Pass mark, fixed before the first run,** for each model:
 
 - cases 1 to 3 are correct in every run,
-- and every write-up in cases 4 and 5 meets every check, except that one wrong source per run is allowed.
+- and every write-up in cases 4 and 5 meets every check, except that one wrong source per run is allowed,
+- and each set of three case 4 runs meets the variety check.
+
+The variety check was added on 2026-12-24, after early runs gave four write-ups with the same name, and before the first complete set.
 
 The pass mark is a first proposal by the author of the skill. The maintainer may change it.
