@@ -29,6 +29,8 @@ Look through the notes for the name the GM gave, and for other names of the same
 - **Named, but not in the notes:** say so, list the ones that are, ask, and stop. Say nothing about what the missing faction might be.
 - **No notes:** say that you need notes about the faction, and stop.
 
+When you list factions, take each line from canon or the session log only: nothing from prep, nothing from the hold-back list, and nothing the faction could not know.
+
 ## 2. Read the notes
 
 Identify, from file names and headings: the **session log** (what happened at the table), **canon** (settled facts), the **hold-back list** (secrets, and when each may come out), and **prep** (plans for sessions).
@@ -38,7 +40,7 @@ Get the total word count from a tool, such as `wc -w`. A count made by eye is no
 - **Up to about 15,000 words:** read all of it.
 - **More than that, or no tool to count with and the notes are not plainly short:** read in full the hold-back list, any timeline, any setting rules, the list of people and the two most recent sessions in the log. Then search the rest for the faction, its members, rivals, places and property, under all the names the notes use for them. Read the whole section around each hit.
 
-Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.** Take one thing from it, the date of the next session. Use no other detail that only prep gives. A file titled "(proposal)" is not canon either.
+Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.** Take one thing from it, the date of the next session. Use no other detail that only prep gives. If you notice mistakes in the prep, leave them out of the reply: this is not a continuity check. A file titled "(proposal)" is not canon either.
 
 ## 3. Ground the faction
 
@@ -84,7 +86,7 @@ About 120 words or fewer per move.
 
 Go through the moves one sentence at a time.
 
-1. **Knowledge:** what does this sentence assume that the faction knows? Point to the note that shows how. If there is none, rewrite the move.
+1. **Knowledge:** what does this sentence assume that the faction knows? Point to the note that shows how. If there is none, rewrite the move. This covers weak points and outcomes too: do not have the faction find something the party hid unless the GM asked for that.
 2. **Current state:** is every person, place and object as the latest notes leave it? A building that burned down is gone.
 3. **Setting rules and time:** does it break a limit the notes set? Can it be done in the time there is?
 4. **Prep:** does anything come only from prep? Remove it.
@@ -97,7 +99,7 @@ Fix what fails, then check the changed sentences again.
 
 ## 6. Reply
 
-Follow [the output template](references/output-template.md). End by asking which move to use, and say that the GM can mix them or ask for three more.
+Follow [the output template](references/output-template.md). Give all three moves in full in one message. A note that you are working on them is not a reply. End by asking which move to use, and say that the GM can mix them or ask for three more.
 
 ## 7. When the GM chooses
 
