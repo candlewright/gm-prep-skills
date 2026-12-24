@@ -25,7 +25,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 3. Add the **gm-prep-skills** plugin. It brings all the skills.
 4. Start a chat, attach your notes and ask for what you need, as under [Use](#use).
 
-If the skills do not run, check in **Settings > Capabilities** that code execution and file creation is on. On a work or school account, an admin may have to allow plugins. The skills were tested in Claude Code, not yet on the web.
+If the skills do not run, check in **Settings > Capabilities** that code execution and file creation is on. On a work or school account, an admin may have to allow plugins. The benchmarks were run in Claude Code. On the web, the plugin has only been tried by hand on the sample notes.
 
 ### Claude Code
 
@@ -139,9 +139,16 @@ Answer what you can, and it gives you the final entry to paste into your log. Wi
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
 - `continuity-check` and `session-prep` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
+## Privacy and support
+
+- **What it is:** five sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
+- **What it runs:** a word count of your notes, such as `wc -w`. It writes a file only if you ask it to save something, and then as a new file.
+- **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills/issues/new/choose). Leave out private notes. For a security problem, follow [SECURITY.md](SECURITY.md).
+
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a skill and [SECURITY.md](SECURITY.md) to report a problem.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a skill.
 
 ## License
 
