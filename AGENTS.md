@@ -1,0 +1,36 @@
+# Guide for contributors and coding agents
+
+Open AI skills for tabletop RPG game masters, following the [Agent Skills specification](https://agentskills.io/specification). One maintainer with limited time: keep every change small.
+
+## What belongs here
+
+- A skill belongs here only if it would still work with a different game system. Skills that need one system's rules go in a separate repository.
+- Skills help a human GM prepare. They read notes. They never run the game.
+
+## Skill folders
+
+- Each folder in `skills/` is self-contained. It must work when copied out on its own.
+- `SKILL.md` stays under 500 lines.
+- References are one level deep: `SKILL.md` links to files in the skill folder, and those files do not link on to others.
+- The folder name equals `name` in the frontmatter.
+
+## Scripts
+
+- Never let the model do math that a script can do.
+- Scripts are written in TypeScript and shipped as bundled `.mjs` files with no runtime dependencies.
+- Don't add TypeScript tooling until a skill needs it. There is none yet.
+
+## Content
+
+- Never commit copyrighted rulebook or setting text.
+- Never commit private campaign notes. The git-ignored `private/` folder is for the maintainer's own.
+
+## Benchmarks
+
+- Benchmark answers live only in `evals/`, never in `samples/`.
+- Run benchmarks from a copy of the sample folder outside this repository, so the agent can't read the answer key.
+
+## Before you commit
+
+- Run the two checks in [CONTRIBUTING.md](CONTRIBUTING.md#validate). CI runs the same ones.
+- Add a line to [CHANGELOG.md](CHANGELOG.md) under Unreleased.
