@@ -4,6 +4,10 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## Unreleased
 
+## 0.1.0 - 2026-12-24
+
+First release. All five skills are early drafts, and none has passed its own benchmark yet.
+
 ### Changed
 
 - Security reports now go through GitHub's private vulnerability reporting. See SECURITY.md.
