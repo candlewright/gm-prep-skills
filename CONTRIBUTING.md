@@ -22,6 +22,10 @@ node scripts/check-links.mjs
 
 The first check is the [Agent Skills](https://agentskills.io/specification) reference validator. The second checks that relative links in Markdown files point to files that exist.
 
+## Release
+
+Publish a GitHub release from `main` with a tag such as `v0.1.0`, after moving the Unreleased lines in [CHANGELOG.md](CHANGELOG.md) under that version. The Release workflow then attaches one ZIP per skill. The download links in the README always point to the newest release.
+
 ## Your content
 
 By opening a pull request you confirm that you wrote the content or otherwise have the right to submit it, and that you license it under the [MIT License](LICENSE).

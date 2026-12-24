@@ -33,13 +33,32 @@ If the skills do not run, check in **Settings > Capabilities** that code executi
 /plugin install gm-prep-skills --marketplace candlewright/gm-prep-skills
 ```
 
-### Cursor and other agents
+### Gemini and ChatGPT
+
+These take one skill at a time, as a ZIP file. Download the ones you want:
+
+[continuity-check](https://github.com/candlewright/gm-prep-skills/releases/latest/download/continuity-check.zip) · [session-prep](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-prep.zip) · [session-wrapup](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-wrapup.zip) · [npc-maker](https://github.com/candlewright/gm-prep-skills/releases/latest/download/npc-maker.zip) · [faction-moves](https://github.com/candlewright/gm-prep-skills/releases/latest/download/faction-moves.zip)
+
+- **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
+- **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
+- **Other ChatGPT plans** have no skill upload that we know of. Instead, unzip the file, paste `SKILL.md` into a project's instructions, and add the file from `references/` and your notes to the project.
+
+An uploaded skill does not update itself: download the new ZIP and upload it again. The skills were tuned and tested only on Claude. Nobody has tested them in Gemini or ChatGPT yet, so [tell us](https://github.com/candlewright/gm-prep-skills/issues/new/choose) how it goes.
+
+### Codex
+
+```sh
+codex plugin marketplace add candlewright/gm-prep-skills
+codex plugin add gm-prep-skills@candlewright
+```
+
+### Cursor, Gemini CLI and other agents
 
 ```sh
 npx skills add candlewright/gm-prep-skills
 ```
 
-Add `--skill` and a name, such as `--skill npc-maker`, to install one skill, `-a claude-code` or `-a cursor` to choose the agent, and `-g` to install for all your projects. The command comes from the [skills CLI](https://github.com/vercel-labs/skills).
+Add `--skill` and a name, such as `--skill npc-maker`, to install one skill, `-a cursor`, `-a gemini-cli` or `-a antigravity` to choose the agent, and `-g` to install for all your projects. The command comes from the [skills CLI](https://github.com/vercel-labs/skills).
 
 ### Manual install
 
