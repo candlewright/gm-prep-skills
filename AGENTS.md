@@ -6,6 +6,7 @@ Open AI skills for tabletop RPG game masters, following the [Agent Skills specif
 
 - A skill belongs here only if it would still work with a different game system. Skills that need one system's rules go in a separate repository.
 - Skills help a human GM prepare. They read notes. They never run the game.
+- A skill may propose new material if it marks it as a proposal, lists what it adds to the canon, and never edits existing notes.
 
 ## Skill folders
 

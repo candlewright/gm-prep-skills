@@ -4,7 +4,7 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early drafts.** Both skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. Neither has passed its own benchmark yet: see the results for [continuity-check](evals/harbor-of-salt/results.md) and [session-prep](evals/harbor-of-salt/session-prep-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
+> **Status: early drafts.** All three skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md) and [npc-maker](evals/harbor-of-salt/npc-maker-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
@@ -12,6 +12,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 |---|---|---|
 | [continuity-check](skills/continuity-check/SKILL.md) | Checks new prep against your existing notes. Reports contradictions, secrets revealed too early and clues with a single source, quoting both sides. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/results.md) |
 | [session-prep](skills/session-prep/SKILL.md) | Builds a one-page brief of a session from your notes: the planned events, the forks your notes set up, and the NPCs and encounters, each with the file and heading where it is written. Adds nothing of its own. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/session-prep-results.md) |
+| [npc-maker](skills/npc-maker/SKILL.md) | Creates an NPC who fits your notes: looks, age, voice, want, secret, history and ties, with no stats. Lists every fact it adds to your canon for you to accept or cut. Starts from three concepts or a few questions, as you prefer. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/npc-maker-results.md) |
 
 ## Install
 
@@ -19,7 +20,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 npx skills add candlewright/gm-prep-skills
 ```
 
-Add `--skill continuity-check` or `--skill session-prep` to install one skill, `-a claude-code` or `-a cursor` to choose the agent, and `-g` to install for all your projects. The command comes from the [skills CLI](https://github.com/vercel-labs/skills).
+Add `--skill` and a name, such as `--skill npc-maker`, to install one skill, `-a claude-code` or `-a cursor` to choose the agent, and `-g` to install for all your projects. The command comes from the [skills CLI](https://github.com/vercel-labs/skills).
 
 ### Manual install
 
@@ -63,12 +64,26 @@ For a brief of the session instead of a check, ask:
 | Mirel Ashdown, "the ferryman" | Offers passage to the mill (Scene 3) | canon.md, People · hold-back.md, item 2 · session-log.md, Session 5 |
 ```
 
+For a new character, ask:
+
+> Make me an NPC for the mill road.
+
+It asks whether you want three quick concepts or a few questions first. The finished NPC ends with what it would change:
+
+```markdown
+## New facts this adds to your canon
+
+- Mirel learned to row from Oda and took over her license. Your notes don't say how Mirel became the ferryman.
+- There is a toll gate on the mill road. Your notes mention the road but no gate.
+```
+
 ## Limits
 
 - **Read-only by instruction, not by enforcement.** The skills tell the agent not to edit, move or delete your notes, but nothing technically prevents it. Keep a backup or use version control, and deny write permission if your agent lets you.
 - `continuity-check` can miss problems and raise false alarms. You decide what to change.
 - `session-prep` only reorganizes what you wrote. It can leave an item out, misstate a detail in a summary line, or point to a place that mentions an NPC but is not their latest appearance.
-- Neither skill judges game rules, balance or writing quality, writes content, or runs the game.
+- `npc-maker` proposes new material and does not edit your notes. It can miss a new fact in its list or contradict a detail, more often on smaller models, so read the NPC before you use it. Say "NPC" in your request, or your agent may not load the skill.
+- `continuity-check` and `session-prep` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
 ## Contributing
 
