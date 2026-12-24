@@ -4,7 +4,7 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early drafts.** All four skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md) and [faction-moves](evals/harbor-of-salt/faction-moves-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
+> **Status: early drafts.** All five skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md) and [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
@@ -14,6 +14,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 | [session-prep](skills/session-prep/SKILL.md) | Builds a one-page brief of a session from your notes: the planned events, the forks your notes set up, and the NPCs and encounters, each with the file and heading where it is written. Adds nothing of its own. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/session-prep-results.md) |
 | [npc-maker](skills/npc-maker/SKILL.md) | Creates an NPC who fits your notes: looks, age, voice, want, secret, history and ties, with no stats. Lists every fact it adds to your canon for you to accept or cut. Starts from three concepts or a few questions, as you prefer. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/npc-maker-results.md) |
 | [faction-moves](skills/faction-moves/SKILL.md) | Offers three things a faction from your notes might do before the next session, based only on what it could know. Each comes with two signs for the players, a weak point, and what happens if nobody steps in. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/faction-moves-results.md) |
+| [session-wrapup](skills/session-wrapup/SKILL.md) | Turns your notes, a transcript or your memory of a session into a log entry. Shows a draft with up to five questions about what matters later, then the final entry. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/session-wrapup-results.md) |
 
 ## Install
 
@@ -93,6 +94,24 @@ You get three moves to choose from. One might read, in part:
 2. Tam Greaves complains at the bar that the carters no longer stop for a drink.
 ```
 
+After a game, ask:
+
+> Wrap up last night's session from raw-notes.md.
+
+You get a draft of the log entry, and questions about what your notes leave open:
+
+```markdown
+**Changed:** Jonas or Sefa has the lantern (unsure).
+**Left open:** The ferry is due back in a week.
+
+## Check these
+
+1. Who has the lantern, Jonas or Sefa?
+2. Did Mirel ask for anything in return for the ferry?
+```
+
+Answer what you can, and it gives you the final entry to paste into your log. With no notes at all, it asks you about the session first.
+
 ## Limits
 
 - **Read-only by instruction, not by enforcement.** The skills tell the agent not to edit, move or delete your notes, but nothing technically prevents it. Keep a backup or use version control, and deny write permission if your agent lets you.
@@ -100,6 +119,7 @@ You get three moves to choose from. One might read, in part:
 - `session-prep` only reorganizes what you wrote. It can leave an item out, misstate a detail in a summary line, or point to a place that mentions an NPC but is not their latest appearance.
 - `npc-maker` proposes new material and does not edit your notes. It can miss a new fact in its list or contradict a detail, more often on smaller models, so read the NPC before you use it. Say "NPC" in your request, or your agent may not load the skill.
 - `faction-moves` works on one faction at a time and never creates one. It can still get a detail wrong or use something that only your prep says, more often on smaller models. If it stops after saying that it is working on the moves, tell it to go on.
+- `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
 - `continuity-check` and `session-prep` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
 ## Contributing
