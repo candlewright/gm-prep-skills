@@ -44,7 +44,7 @@ Which source to believe:
 
 1. The latest state in the session log wins. If canon says that a bell is broken and the log says that it was repaired, it rings.
 2. Canon comes next.
-3. **Prep comes last, played or not.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not build on a detail that only prep gives.
+3. **Prep comes last, played or not.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not use a detail that only prep gives, in a concept or a write-up, even with a warning. If you notice problems in the prep, leave them out of the reply: this is not a continuity check.
 
 A file titled "(proposal)" is not canon. Use it only to avoid reusing its names.
 
@@ -64,7 +64,7 @@ Fill every field in [the output template](references/output-template.md): name, 
 - **The want drives scenes.** It is something they are trying to get or prevent now, which the party could help or hinder.
 - **The secret matters to someone** in the campaign, and could come out in play.
 - **Ties may be invented.** You may add to what the notes say about an existing person or event. You may never contradict it.
-- **Keep invention small.** Name a new person, place or event only if the NPC needs it. Each one is something the GM has to review.
+- **Keep invention small.** Two or three ties are enough. Name a new person, place or event only if the NPC needs it. Each one is something the GM has to review.
 
 If the request itself conflicts with the notes, say what conflicts, quote the line, and write the nearest NPC that fits.
 
@@ -80,7 +80,7 @@ Go through the draft one sentence at a time.
 4. **Setting rules:** does anything break a limit the notes set?
 5. **Knowledge:** for each thing the NPC knows, how did they learn it? If the notes say that nobody else knows, they do not know.
 6. **Hold-back list:** compare every item with every sentence. Remove hints from role, appearance and voice. List anything left elsewhere that touches an item.
-7. **New facts:** for each sentence, ask "does this say something about an existing person, place, group, object or event that the notes do not say?" and "does this introduce a new named or specific person, place, group, object or event?" Every yes goes under "New facts this adds to your canon". Relatives, past jobs, meetings, debts and anything an existing character knows, feels or did are the ones most often missed.
+7. **New facts:** for each sentence, ask "does this say something about an existing person, place, group, object or event that the notes do not say?" and "does this introduce a new named or specific person, place, group, object or event?" Every yes goes under "New facts this adds to your canon". Then go through History and Ties once more, clause by clause: what an existing character did, knows, thinks or feels, what they owe or pay, who was present at a known event, and how a place or group works. These are the ones most often missed. Listing one fact too many is better than one too few.
 8. **Sources:** open each place you cite and confirm that it says what you use it for.
 
 Fix what fails, then check the changed sentences again.
