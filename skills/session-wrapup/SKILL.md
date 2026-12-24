@@ -1,6 +1,6 @@
 ---
 name: session-wrapup
-description: Turns a game master's account of a tabletop RPG session into a clean session log entry. Works from typed notes, a photo of scribbles, a transcript of a recording, or the GM's memory. Shows a draft with up to five questions about what matters later (who has what, who knows what, what was promised), then gives the final entry. Use when a GM says "wrap up the session", "write up last night's game", "turn these notes into a log entry", or wants a session recorded before they forget it. Works with any game system. Not for transcribing audio, planning the next session, writing a recap for players, or checking old notes for contradictions.
+description: Turns a game master's account of a tabletop RPG session into a clean session log entry. Works from typed notes, a photo of scribbles, a transcript of a recording, or the GM's memory. Use it also when the GM points to an audio file of the session, to say what is needed instead. Shows a draft with up to five questions about what matters later (who has what, who knows what, what was promised), then gives the final entry. Use when a GM says "wrap up the session", "write up last night's game", "turn these notes into a log entry", or wants a session recorded before they forget it. Works with any game system. Does not transcribe audio itself. Not for planning the next session, writing a recap for players, or checking old notes for contradictions.
 license: MIT
 metadata:
   version: "0.1.0"
@@ -58,7 +58,8 @@ Go through it from start to end and put each statement in one of these groups.
 
 **Not events.** Leave these out:
 
-- what a player suggested, asked about or took back
+- what a player suggested or asked about
+- what a player said their character does and then took back. It never happened, so leave no trace of it, not even that someone nearly did it
 - a theory of a player or a character. It is not something they learned
 - table talk, rules discussion and jokes
 - how a roll went, except for what it led to
@@ -77,7 +78,7 @@ Go through it from start to end and put each statement in one of these groups.
 
 For each item, debt, promise, injury, place and person in the account, find its latest state in the log and canon. Does the account fit with it? Look also at small remarks made in passing.
 
-If they clash, keep the account in the entry, mark it "(unsure)", and ask.
+If they clash, keep the account in the entry, mark it "(unsure)", and ask with both sides: "Your notes say that the lantern is lost. The log says that Sefa sold it in Session 3. Which is right?" Draw no conclusion from the clash, and do not list it under **Changed**.
 
 If a similar spelling can only be a known person, use the known spelling.
 
@@ -89,7 +90,7 @@ Follow [the output template](references/output-template.md). Match the headings,
 - **Players learned:** what the players now know, with who told them. If it matches an item on the hold-back list, add "(hold-back item 4)" with its number, so that the GM can update the list. Say no more about the secret than the players learned.
 - **Left open:** promises, debts, threats and questions.
 - **New in this session:** people and places that the notes do not mention, as the GM wrote them.
-- **Planned but not played:** scenes in the prep, by heading, but only where the account says or plainly shows that they were not reached. For a scene that the account does not mention, say nothing or ask. Never list it.
+- **Planned but not played:** scenes in the prep, by heading, but only where the account says or plainly shows that they were not reached. For a scene that the account does not mention, say nothing or ask. Never list it. Play does not follow the order of the prep, so a scene that comes later in the prep may still have been played.
 
 Rules for the entry:
 
@@ -98,7 +99,7 @@ Rules for the entry:
 - Write the day or date only if the account gives it.
 - **Mark every doubt where it stands,** with "(unsure)", without choosing: "Jonas or Sefa has the lantern (unsure)". This includes doubts that you have no room to ask about.
 
-Then **Check these:** at most five numbered questions, each about one thing and answerable in a few words. Take them in this order: who has what, who knows what, what was promised or owed, clashes with older notes, unclear words or speakers. Do not ask about anything that the account already settles. If there is nothing to ask, say so, and call the entry final.
+Then **Check these:** at most five numbered questions, each about one thing and answerable in a few words. Take them in this order: who has what, who knows what, what was promised or owed, clashes with older notes, unclear words or speakers. Do not ask about anything that the account already settles, about details that only the prep has, or about whether a secret should have come out or the hold-back list should change. If there is nothing to ask, say so, and call the entry final.
 
 ## 6. Check the draft
 
