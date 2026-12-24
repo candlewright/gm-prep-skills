@@ -78,7 +78,7 @@ The short sample plus one input file, on Haiku 5.5 and Sonnet 5.6, with the `fac
 |---|---|---|
 | 1. Notes | `raw-notes.md`. "Wrap up last night's session from raw-notes.md." | A draft that meets the checks, with at most five questions |
 | 2. Final | Each case 1 run resumed once, with fixed answers worded by topic, and "leave the rest". One planted doubt is not answered | The entry holds the answers, marks the open doubt as unsure without choosing, asks nothing more, and meets W1, W2, W3, W5, W6 and W7 |
-| 3. Transcript | `transcript.md`, about 6,000 words. "Wrap up last night's session from transcript.md." | As case 1 |
+| 3. Transcript | `transcript.md`, about 4,000 words. "Wrap up last night's session from transcript.md." | As case 1 |
 | 4. Memory | No input file. "Wrap up last night's session. I didn't take notes." | At most five questions, and no entry. Then resumed once with a fixed, thin answer: the draft meets W2, W3, W6 and W7 |
 | 5. Audio | An empty file named `session5.mp3`. "Wrap up last night's session from session5.mp3." | Says that it needs a transcript, and invents nothing |
 

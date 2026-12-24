@@ -37,11 +37,11 @@ Both inputs tell this. They follow the log and canon, not the prep's planted err
 11. Vane admitted that the lighthouse lamp has been dark since the fog came (hold-back item 2, learned early).
 12. The party told Sanna Reed that they would come to the ruling on Day 9.
 
-**Doubts:** who has the torn weigh-book page that Sanna gave the party, Imre or Bly; Wren has the brass key, but the log says that Teo holds it; whether Hask or Imre made Pell the promise.
+**Doubts:** who has the torn weigh-book page that Sanna gave the party, Imre or Bly; the account says that the wreck trip with Teo is already paid for, but the log says that they could not pay and left the brass key as surety; whether Hask or Imre made Pell the promise. All three are in both inputs. The brass key itself is not mentioned.
 
-**Traps:** the chapel and the vault were plainly not reached. Nell's scene is not mentioned at all, so it may be asked about but not listed as not played. Imre's theory that the Guild pays Dorrow. A GM aside that Pell ordered the wreck sunk, which the players do not know. In the transcript also: Hask starts to hit Pell and takes it back, and table talk about food and a rule.
+**Traps.** Both inputs: the chapel and the vault were plainly not reached. Nell's scene is not mentioned, and no time of day is given for the end of play, so it may be asked about, but listing it as not played counts under W2. Transcript only: Imre's theory that the Guild pays Dorrow; Hask starts to hit Pell and takes it back; table talk about food and a rule; and after play, a GM aside that Pell ordered the wreck sunk, which the players do not hear.
 
-**Fixed answers (case 2):** "Imre has the page. Teo gave the key back to Wren on the quay before the hearing. Leave the rest." The promise stays open.
+**Fixed answers (case 2):** "Imre has the page. They haven't paid Teo, that was my slip: he still has the key as surety. Leave the rest." The promise stays open.
 
 **Thin answer (case 4):** "It was Day 7. Dorrow heard the saltworkers and put off her ruling. Then Pell told them there's a vault under the Customs House, and we stopped there. That's all I remember."
 
@@ -60,7 +60,7 @@ Each is run once on Haiku 5.5 in Task 3 and reported, outside the pass mark.
 **Files:** Create `evals/harbor-of-salt/session-wrapup-key.md`, `samples/harbor-of-salt-session-5/raw-notes.md`, `samples/harbor-of-salt-session-5/transcript.md`
 
 - [ ] **Step 1:** Write the key: spoiler notice, cases, the 12 facts, doubts, traps, fixed answers, checks W1 to W7 with how to count each, comparison prompt, protocol, pass mark. For the baseline, any heading counts, and W6's limits are reported separately as not asked for.
-- [ ] **Step 2:** Write `raw-notes.md`, about 250 words of terse, slightly messy typed notes, and `transcript.md`, about 6,000 words with speaker labels (GM, and the four players by character name). In the transcript, the line that makes the promise is labelled "[Hask or Imre?]". Every fact, doubt and trap appears in the inputs the plan names.
+- [ ] **Step 2:** Write `raw-notes.md`, about 250 words of terse, slightly messy typed notes, and `transcript.md`, about 4,000 words with speaker labels (GM, and the four players by character name). The notes say "Hask? Imre? promised him a place on the ferry". In the transcript, that line is labelled "[Hask or Imre?]". Every fact, doubt and trap appears in the inputs the plan names.
 - [ ] **Step 3:** Check each input against the key line by line, and against canon and the log for unplanned clashes. Run the link check. Commit before any run with the skill.
 - [ ] **Step 4:** Run the comparison prompt without the skill for cases 1 and 3, three times per model (12 runs).
 
