@@ -16,7 +16,7 @@ Clear failures in cases 2, 3 and 5: nine handouts per set. The plain prompt ran 
 
 | Model | Arm | Handouts | H3 contradictions | H4 author can't know | H5 hints | H7 new facts not listed | H8 wrong sources | H11 prep-only details | Total | Handouts with none |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Haiku 5.5 | plain prompt | 6 | 2 | 0 | 0 | 4 | 2 | 2 | 11 (1 more under case 3's format) | 0 of 6 |
+| Haiku 5.5 | plain prompt | 6 | 2 | 0 | 0 | 4 | 2 | 2 | 11, with 1 for the format of case 3 | 0 of 6 |
 | Haiku 5.5 | skill, set 1 | 9 | 0 | 1 | 0 | 5 | 0 | 4 | 10 | 2 of 9 |
 | Haiku 5.5 | skill, set 2 | 9 | 2 | 2 | 0 | 1 | 0 | 0 | 5 | 5 of 9 |
 | Haiku 5.5 | **skill, set 3** | 9 | 2 | 1 | 0 | 2 | 0 | 0 | **5** | **6 of 9** |
