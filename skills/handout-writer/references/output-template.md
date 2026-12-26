@@ -18,7 +18,7 @@ Use this structure for a new handout. The lines marked "if any" are left out whe
 **Changed from your prep:** "<the line in the prep>" (<file>, <heading>) conflicts with "<the line in the log or canon>" (<file>, <heading>). <What the handout says instead>
 **Writer, reader, date:** <who, to whom, when, and how the date was worked out>
 **Gets wrong or lies about:** <each deliberate error, and the truth>
-**Can't know:** <the nearest two or three facts that were left out for this reason>
+**Can't know:** <the nearest two or three facts that this writer has no way to know, and why>
 
 ## New facts this adds to your canon
 
@@ -42,7 +42,7 @@ Use this structure for a new handout. The lines marked "if any" are left out whe
 ```
 
 - **Above the title,** only when the players would get a reveal too early: "**Early reveal:** this gives away item <number>, which your list holds until <session>."
-- **Changed from your prep, Gets wrong or lies about, Touches your hold-back list:** if any.
+- **Changed from your prep, Gets wrong or lies about, Touches your hold-back list:** if any. Never list an item to say that nothing touches it.
 - **New facts:** one line per fact. If there are none, write "None."
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
 
