@@ -1,6 +1,6 @@
 # Page template
 
-One page that prints well in black and white, on A4 or Letter paper. Copy it as it is. Replace `KIND` and `BODY`, and change nothing else.
+One page that prints well in black and white, on A4 or Letter paper. Copy it as it is. Replace `KIND` and `BODY`, and change nothing else, except `lang` for text that is not in English.
 
 ```html
 <!DOCTYPE html>
@@ -30,7 +30,7 @@ BODY
 
 ## KIND
 
-One of these words: Letter, Note, Notice, Ledger, Label, Document. Use the GM's own word if it is one of them, else the closest. It says what the paper is, never what it says: a confession is a Note. If the text is not in English, change `lang` to its language code. That is the only other change allowed.
+One of these words: Letter, Note, Notice, Ledger, Label, Document. Use the GM's own word if it is one of them, else the closest. It says what the paper is, never what it says: a confession is a Note. If the text is not in English, change `lang` to its language code.
 
 ## BODY
 

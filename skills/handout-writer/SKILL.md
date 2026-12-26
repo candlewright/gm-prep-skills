@@ -17,7 +17,7 @@ Write one document as its author would have written it. The result is a **propos
 - Read only the files or folder the GM pointed to, or the folder they are working in.
 - **No rules terms.** No stats, levels, dice or difficulty numbers from any game, even if the notes use them.
 - One document for each request. Write original text: never copy a letter or prop from a published book, film or game.
-- **Finish in one reply.** The only text you write is the questions in step 2 or the finished handout. Never stop after saying what you are about to do.
+- **Finish in one reply.** The only text you write is the questions in step 2, the finished handout, or the short reply in step 8. Never stop after saying what you are about to do.
 
 **Which steps:**
 
@@ -38,9 +38,9 @@ Get the total word count from a tool, such as `wc -w`. A count made by eye is no
 
 If there are no notes, carry on, and say under Coverage that nothing was checked.
 
-Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.**
+Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.** A file titled "(proposal)" is not canon: leave it out.
 
-**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change. In your notes to the GM, do not repeat where the prep has it handed over.
+**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change. If it gives away or hints at something on the hold-back list too early, leave that out and report it the same way: a secret in the prep is not a request to reveal it. In your notes to the GM, do not repeat where the prep has it handed over.
 
 **The rest of the prep is off limits,** and all of it is when there is no brief. That includes what prep says a character wants, fears, offers, says or is accused of, even the author of your document. Those scenes have not been played, and may never be. Do not use such a detail with a warning, or list it as a new fact: leave it out, and give the author a reason that rests on the log or canon instead. Say nothing about mistakes elsewhere in the prep, such as in where or how the handout changes hands: this is not a continuity check.
 
@@ -76,14 +76,15 @@ Settle these before you write a word of the document. Keep the list to yourself:
 - **Neither the lead nor the gap may come from a held-back secret,** point at one or hint at one, unless the GM asked for that reveal. With an author who is part of a secret, take both from ordinary business: a fee, a name, a cargo, a late delivery. Do not say where such an author was, how they felt or what they saw at a time or place that the secret is about.
 - The author does not explain what the reader already knows, and does not say that the document matters.
 - **Keep invention small.** Each new person, place or event is something the GM has to review. If the notes leave a person unnamed, let them sign with a title, an initial or a mark.
+- Use only names and dates that people in the world would use, never the GM's labels, such as "Day 1", "Session 3" or "the party".
 - Use plain words. Avoid "not this, but that" sentences, threes of everything, and a dramatic last line.
-- Layout marks: a heading, short paragraphs, a list, a table for a ledger, ~~struck-out text~~ and a sign-off. Nothing else, so that it can be printed as it is.
+- Layout marks: a heading, short paragraphs, **bold**, a bulleted list, a table for a ledger, ~~struck-out text~~ and a sign-off. Nothing else, so that it can be printed as it is.
 
 ## 5. Compare with the hold-back list
 
 Take each item in turn and compare it with every sentence of the player text, the title included. Would a player who reads this start to suspect it? Look for the indirect signs too: an odd habit, a strange absence, a time that is a little too exact. Remove whatever does.
 
-If the GM asked for a reveal, state all of it outright, in words a player can't misread, and remove hints of all the others. List the item and its earliest session under "Touches your hold-back list". Items that the handout does not touch are not listed, not even to say so. If none is touched, leave the section out. If the players would get the handout before that session, or you can't tell when they get it, put one line above the title that says so.
+If the GM's own request asks for a reveal, state all of it outright, in words a player can't misread, and remove hints of all the others. List the item and its earliest session under "Touches your hold-back list". An item is touched if the handout reveals it, or if its writer is part of the secret and leaves it out. The others are not listed, not even to say so. If none is touched, leave the section out. If the players would get the handout before that session, or you can't tell when they get it, put one line above the title that says so.
 
 ## 6. Check the draft
 

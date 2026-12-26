@@ -42,7 +42,7 @@ These take one skill at a time, as a ZIP file. Download the ones you want:
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
-- **Other ChatGPT plans** have no skill upload that we know of. Instead, unzip the file, paste `SKILL.md` into a project's instructions, and add the file from `references/` and your notes to the project.
+- **Other ChatGPT plans** have no skill upload that we know of. Instead, unzip the file, paste `SKILL.md` into a project's instructions, and add the files from `references/` and your notes to the project.
 
 An uploaded skill does not update itself: download the new ZIP and upload it again. The skills were tuned and tested only on Claude. Nobody has tested them in Gemini or ChatGPT yet, so [tell us](https://github.com/candlewright/gm-prep-skills/issues/new/choose) how it goes.
 

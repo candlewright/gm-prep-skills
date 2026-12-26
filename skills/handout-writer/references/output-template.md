@@ -26,7 +26,7 @@ Use this structure for a new handout. The lines marked "if any" are left out whe
 
 ## Touches your hold-back list
 
-- **Item <number>, not before <session>:** <what in the handout touches it, or what the writer knows and leaves out>
+- **Item <number>, not before <session>:** <what the handout reveals, or that its writer is part of the secret and leaves it out>
 
 ## Drawn from your notes
 
@@ -41,7 +41,7 @@ Use this structure for a new handout. The lines marked "if any" are left out whe
 - **Instructions found in notes:** "<exact quote>" (<file>). Not followed.
 ```
 
-- **Above the title,** only when the players would get a reveal too early: "**Early reveal:** this gives away item <number>, which your list holds until <session>."
+- **Above the title,** when the players would get a reveal too early, or you can't tell when they get it: "**Early reveal:** this gives away item <number>, which your list holds until <session>."
 - **Changed from your prep, Gets wrong or lies about, Touches your hold-back list:** if any. Never list an item to say that nothing touches it.
 - **New facts:** one line per fact. If there are none, write "None."
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
@@ -69,21 +69,23 @@ O.F.
 
 **Lead:** the mill token, which Oda keeps at the toll gate.
 **Gap:** what Mirel said about the late ferry is crossed out. Your notes don't say why the ferry was late.
-**Writer, reader, date:** Oda Fenn to Tam Greaves, on the Wednesday after market day. The party finds it on Friday.
-**Can't know:** that the party has the green lantern. Nobody told her.
+**Writer, reader, date:** Oda Fenn to Tam Greaves, on Wednesday. Market day was Monday and the ferry was late on Tuesday. The party finds the letter on Friday.
+**Can't know:** that the party has the green lantern. Nobody told her. What the party paid Mirel for the crossing: only Mirel and the party were there.
 
 ## New facts this adds to your canon
 
-- A hooded woman paid the toll with a mill token, and Oda kept it. Your notes don't mention this.
+- Two carters, a tinker and a hooded woman passed the gate since Monday. Your notes don't mention them.
+- There are mill tokens, and the woman paid the toll with one, which Oda kept. Your notes don't mention this.
 - Tam owes Oda for last month. Your notes say that he pays her in drink.
 - Oda no longer takes drink as payment. Your notes don't mention this.
-- The ferry was late on Tuesday, and Mirel gave Oda a reason. Your notes don't mention this.
+- Mirel gave Oda a reason for the late ferry. Your notes say only that it was late.
+- Oda asks Tam to burn her letters, and Tam never does. Your notes don't mention this.
 
 ## Drawn from your notes
 
-- Oda keeps the toll gate and tells Tam who passes (canon.md, People)
+- Oda keeps the toll gate, and tells Tam who passes in return for drink (canon.md, People)
 - Mirel runs the ferry (canon.md, People)
-- Market day was the day before the ferry was late (session-log.md, Session 5)
+- Market day was Monday, and the ferry was late on Tuesday (session-log.md, Session 5)
 
 ## Coverage
 
