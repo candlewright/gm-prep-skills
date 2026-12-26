@@ -4,7 +4,7 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early drafts.** All five skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md) and [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
+> **Status: early drafts.** All six skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark on both models yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md), [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md) and [handout-writer](evals/harbor-of-salt/handout-writer-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
@@ -15,6 +15,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 | [npc-maker](skills/npc-maker/SKILL.md) | Creates an NPC who fits your notes: looks, age, voice, want, secret, history and ties, with no stats. Lists every fact it adds to your canon for you to accept or cut. Starts from three concepts or a few questions, as you prefer. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/npc-maker-results.md) |
 | [faction-moves](skills/faction-moves/SKILL.md) | Offers three things a faction from your notes might do before the next session, based only on what it could know. Each comes with two signs for the players, a weak point, and what happens if nobody steps in. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/faction-moves-results.md) |
 | [session-wrapup](skills/session-wrapup/SKILL.md) | Turns your notes, a transcript or your memory of a session into a log entry. Shows a draft with up to five questions about what matters later, then the final entry. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/session-wrapup-results.md) |
+| [handout-writer](skills/handout-writer/SKILL.md) | Writes a letter, notice, ledger page or other document for your players, with only what its author could know. Gives you separate notes with the lead, the gap and every new fact, then a clean page to print if you want one. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/handout-writer-results.md) |
 
 ## Install
 
@@ -148,6 +149,27 @@ You get a draft of the log entry, and questions about what your notes leave open
 
 Answer what you can, and it gives you the final entry to paste into your log. With no notes at all, it asks you about the session first.
 
+For something your players can hold, ask:
+
+> Write the note that Oda sends to Tam, as a handout.
+
+You get the text for the players first, then notes for you:
+
+```markdown
+## Player text
+
+Tam,
+
+Four through the gate since market day. Two carters, the tinker, and a woman in a gray hood who paid with a mill token.
+
+## GM notes
+
+**Lead:** the mill token, which Oda keeps at the toll gate.
+**Can't know:** that the party has the green lantern. Nobody told her.
+```
+
+Say "make it printable" and it saves the player text, and nothing else, as a page that you open in a browser and print.
+
 ## Limits
 
 - **Read-only by instruction, not by enforcement.** The skills tell the agent not to edit, move or delete your notes, but nothing technically prevents it. Keep a backup or use version control, and deny write permission if your agent lets you.
@@ -156,11 +178,12 @@ Answer what you can, and it gives you the final entry to paste into your log. Wi
 - `npc-maker` proposes new material and does not edit your notes. It can miss a new fact in its list or contradict a detail, more often on smaller models, so read the NPC before you use it. Say "NPC" in your request, or your agent may not load the skill.
 - `faction-moves` works on one faction at a time and never creates one. It can still get a detail wrong or use something that only your prep says, more often on smaller models. If it stops after saying that it is working on the moves, tell it to go on.
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
+- `handout-writer` proposes new material. It can let an author know something they shouldn't, or miss a new fact in its list, more often on smaller models, so read the text before your players do. Say "handout" in your request, or your agent may not load the skill. It makes no pictures or maps, and all its printed pages look alike.
 - `continuity-check` and `session-prep` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
 ## Privacy and support
 
-- **What it is:** five sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **What it is:** six sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
 - **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
 - **What it runs:** a word count of your notes, such as `wc -w`. It writes a file only if you ask it to save something, and then as a new file.
 - **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills/issues/new/choose). Leave out private notes. For a security problem, follow [SECURITY.md](SECURITY.md).
