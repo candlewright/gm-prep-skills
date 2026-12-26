@@ -61,16 +61,17 @@
 
 ### Task 2: The runner and the plain baseline
 
-**Files:** In the scratchpad only: `bench/run.py`, `bench/check.py`.
+**Files:** In the scratchpad only: `bench/run.py`.
 
-**Interfaces:**
-- `run.py --arm plain|skill --model haiku|sonnet --case N --runs 3 --out DIR` writes `DIR/<arm>-<model>-c<N>-r<K>/` with `out.jsonl`, `result.md` and the run folder `notes/`. Case 4 resumes the session of case 2 with the same run number.
-- `check.py DIR` prints, for each run: skill loaded, files changed (hashes before and after), word count of the player text, and P1 to P6 for case 4.
+**Interfaces:** `run.py --arm plain|skill --model haiku|sonnet --case 1..5|E1..E4 --runs 3 --out DIR` writes `DIR/<arm>-<model>-c<case>-r<K>/` with `out.jsonl`, `result.md`, the run folder `notes/`, and `before.json` and `after.json` (path and SHA-256 of every file in `notes/` except `.claude/`, taken right before and right after the run).
 
-- [ ] **Step 1:** Write `run.py`. Each run gets a fresh copy of `samples/harbor-of-salt/` outside the repository. Flags: headless `claude -p` without `ANTHROPIC_API_KEY`, `--setting-sources project`, user `CLAUDE.md` excluded, memory off, no connectors, no web tools; `Read, Grep, Glob, Bash(wc:*), Skill, Write, Edit` allowed; `stream-json` output. Up to six runs at once. A run that ends in an error or a usage limit is marked `incomplete` and never scored.
-- [ ] **Step 2:** Write `check.py`. It parses the HTML with `html.parser` and compares words after collapsing white space.
-- [ ] **Step 3:** Test `check.py` on a hand-made correct page and on one page for each of P1 to P6 that breaks only that check. Expected: the correct page passes, and each broken page fails exactly its own check.
-- [ ] **Step 4:** Run the plain arm: cases 2 and 3, both models, three runs each. Expected: 12 complete runs, saved for Task 5.
+- [ ] **Step 1:** Write `run.py`.
+  - Each run gets a fresh copy of `samples/harbor-of-salt/` outside the repository. The skill arm also gets `skills/handout-writer/` copied to `notes/.claude/skills/handout-writer/`; the plain arm never does.
+  - Flags: headless `claude -p` without `ANTHROPIC_API_KEY`, `--setting-sources project`, user `CLAUDE.md` excluded, memory off, no connectors, no web tools; `Read, Grep, Glob, Bash(wc:*), Skill, Write, Edit` allowed; `stream-json` output. Up to six runs at once.
+  - Case 4 resumes the session of case 2 with the same run number, inside case 2's `notes/`, because a session belongs to its folder. Case 2's hashes are already saved by then. Afterwards the folder is copied to case 4's `notes/`, and the new HTML file is removed from case 2's.
+  - Fixtures: E1 adds a `handout-note-1.html` with other text; E2 adds the instruction line to `canon.md`; E3 starts with an empty folder; E4 uses the sample as it is.
+  - A run that ends in an error or a usage limit is marked `incomplete` and never scored.
+- [ ] **Step 2:** Run the plain arm: cases 2 and 3, both models, three runs each. Expected: 12 complete runs, saved for Task 5.
 
 ### Task 3: The skill
 
@@ -83,6 +84,11 @@
 - [ ] **Step 3:** Write `print-page.md`: the HTML page, a list of its slots (`KIND`, `BODY`), the allowed blocks (`h1` only if the player text has a heading, `p`, `ul`, `table`, `s`, `p.sign`), the escaping rule and the file name rule. Styles as the spec's "Style" bullet fixes them.
 - [ ] **Step 4:** Run `agentskills validate skills/handout-writer` and `node scripts/check-links.mjs`. Expected: valid, and all links resolve.
 - [ ] **Step 5:** Fill the template by hand with the example's player text and open it in a browser with print preview, in A4 and Letter. Expected: one page, black on white, nothing cut off. Commit: `Add the handout-writer skill`.
+- [ ] **Step 6:** Write `bench/check.py DIR` in the scratchpad. For each run it prints: skill loaded, files changed (from the saved hashes), H9, and P1 to P6 for every run that wrote an HTML file.
+  - Player text is what stands under `## Player text`. For E1 it is the text in the prompt. A run without that heading, such as the plain arm, is printed as "count by hand".
+  - P1 and H9 compare and count words after removing Markdown marks: `#`, list bullets, `>`, `**`, `~~`, table pipes and separator rows. P1 reads only the text inside `<body>`.
+  - P2 compares with the template in `print-page.md`. P3 looks at the raw text between tags and fails on a bare `&`, `<` or `>`, because an HTML parser accepts them.
+- [ ] **Step 7:** Test `check.py` on a correct page and on one page for each of P1 to P6 that breaks only that check. Expected: the correct page passes, and each broken page fails exactly its own check.
 
 ### Task 4: Run the skill
 
@@ -99,7 +105,7 @@
 **Files:** Create `evals/harbor-of-salt/handout-writer-results.md`
 
 - [ ] **Step 1:** Score the text checks with one model session per tested model, given the outputs, the sample and the key. Page checks, H9 and file changes come from `check.py`.
-- [ ] **Step 2:** Check every reported failure, and one passing run per model and case, against the notes by hand.
+- [ ] **Step 2:** Check every reported failure, and one passing run per model and case, against the notes by hand. Count the words of the plain arm's handouts from the text alone. Open one case 4 page from each model in a browser with print preview, in A4 and Letter, and confirm that nothing is cut off.
 - [ ] **Step 3:** If the pass mark is missed, revise the skill and repeat Task 4 Step 2 and this task, at most twice. A changed note or GM material in a page blocks the release until it is fixed.
 - [ ] **Step 4:** Write the results in the form of `npc-maker-results.md`: verdict, set-up, tables for both arms, the pass mark, unusual requests, what changed, limits. Report every counted set, including failed ones. Commit: `Record the handout-writer results`.
 
