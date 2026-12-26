@@ -30,7 +30,7 @@ BODY
 
 ## KIND
 
-One of these words, whichever is closest: Letter, Note, Notice, Ledger, Label, Document. It says what the paper is, never what it says: a confession is a Note. If the text is not in English, change `lang` to its language code. That is the only other change allowed.
+One of these words: Letter, Note, Notice, Ledger, Label, Document. Use the GM's own word if it is one of them, else the closest. It says what the paper is, never what it says: a confession is a Note. If the text is not in English, change `lang` to its language code. That is the only other change allowed.
 
 ## BODY
 

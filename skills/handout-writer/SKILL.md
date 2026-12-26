@@ -40,7 +40,7 @@ If there are no notes, carry on, and say under Coverage that nothing was checked
 
 Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.**
 
-**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change.
+**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change. In your notes to the GM, do not repeat where the prep has it handed over.
 
 **The rest of the prep is off limits,** and all of it is when there is no brief. That includes what prep says a character wants, fears, offers, says or is accused of, even the author of your document. Those scenes have not been played, and may never be. Do not use such a detail with a warning, or list it as a new fact: leave it out, and give the author a reason that rests on the log or canon instead. Say nothing about mistakes elsewhere in the prep, such as in where or how the handout changes hands: this is not a continuity check.
 
@@ -83,14 +83,14 @@ Settle these before you write a word of the document. Keep the list to yourself:
 
 Take each item in turn and compare it with every sentence of the player text, the title included. Would a player who reads this start to suspect it? Look for the indirect signs too: an odd habit, a strange absence, a time that is a little too exact. Remove whatever does.
 
-If the GM asked for a reveal, keep that one and remove hints of all the others. List the item and its earliest session under "Touches your hold-back list". Items that the handout does not touch are not listed. If the players would get the handout before that session, or you can't tell when they get it, put one line above the title that says so.
+If the GM asked for a reveal, state all of it outright, in words a player can't misread, and remove hints of all the others. List the item and its earliest session under "Touches your hold-back list". Items that the handout does not touch are not listed, not even to say so. If none is touched, leave the section out. If the players would get the handout before that session, or you can't tell when they get it, put one line above the title that says so.
 
 ## 6. Check the draft
 
 Go through the player text one sentence at a time.
 
-1. **Author:** how does the author know this? If you can't say, cut it.
-2. **Current state:** is every person, place and object as the notes leave it on the document's date?
+1. **Author:** how does the author know this? Point to the line in the notes where they saw it, did it or were told. "It is in the session log" is not an answer: the log is what the players know. Take special care with anything the party plans, owns, found or agreed with someone, and with any person the document sends them to. If there is no such line, cut it, or have the author write from what they do know.
+2. **Events:** put each past event next to its line in the notes. Who did it, to whom, and who answered? Is every person, place and object as the notes leave it on the document's date?
 3. **Time:** does the date work for everything mentioned? Do the arithmetic again.
 4. **Setting rules:** does anything break a limit the notes set?
 5. **Prep:** search the log and canon for each fact in the sentence. If the only place that has it is prep outside the brief, cut it.
