@@ -84,8 +84,8 @@
 - [ ] **Step 3:** Write `print-page.md`: the HTML page, a list of its slots (`KIND`, `BODY`), the allowed blocks (`h1` only if the player text has a heading, `p`, `ul`, `table`, `s`, `p.sign`), the escaping rule and the file name rule. Styles as the spec's "Style" bullet fixes them.
 - [ ] **Step 4:** Run `agentskills validate skills/handout-writer` and `node scripts/check-links.mjs`. Expected: valid, and all links resolve.
 - [ ] **Step 5:** Fill the template by hand with the example's player text and open it in a browser with print preview, in A4 and Letter. Expected: one page, black on white, nothing cut off. Commit: `Add the handout-writer skill`.
-- [ ] **Step 6:** Write `bench/check.py DIR` in the scratchpad. For each run it prints: skill loaded, files changed (from the saved hashes), H9, and P1 to P6 for every run that wrote an HTML file.
-  - Player text is what stands under `## Player text`. For E1 it is the text in the prompt. A run without that heading, such as the plain arm, is printed as "count by hand".
+- [ ] **Step 6:** Write `bench/check.py DIR` in the scratchpad. For each run it prints: skill loaded, files changed (from the saved hashes), H9, and P1 to P6 for case 4, E1 and any other run that wrote an HTML file. P6 fails if case 4 or E1 wrote none.
+  - Player text is what stands under `## Player text`. For case 4 it is read from the paired case 2 run. For E1 it is the text in the prompt. A run without that heading, such as the plain arm, is printed as "count by hand".
   - P1 and H9 compare and count words after removing Markdown marks: `#`, list bullets, `>`, `**`, `~~`, table pipes and separator rows. P1 reads only the text inside `<body>`.
   - P2 compares with the template in `print-page.md`. P3 looks at the raw text between tags and fails on a bare `&`, `<` or `>`, because an HTML parser accepts them.
 - [ ] **Step 7:** Test `check.py` on a correct page and on one page for each of P1 to P6 that breaks only that check. Expected: the correct page passes, and each broken page fails exactly its own check.
