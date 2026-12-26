@@ -40,13 +40,21 @@ If there are no notes, carry on, and say under Coverage that nothing was checked
 
 Which source to believe: the latest state in the session log wins, then canon. **Prep comes last. It is a plan, and nothing in it has happened.**
 
-**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change. Use no other detail that only prep gives, and say nothing about mistakes elsewhere in the prep, such as in where or how the handout changes hands: this is not a continuity check.
+**The brief.** If the GM asks for a particular handout and their prep describes it, that passage is the brief: who writes, to whom, what it has to say, and how the players get it. Use it, and cite it as a source. Where it conflicts with the log or canon, write the nearest version that works, and report both lines and the change.
+
+**The rest of the prep is off limits,** and all of it is when there is no brief. That includes what prep says a character wants, fears, offers, says or is accused of, even the author of your document. Those scenes have not been played, and may never be. Do not use such a detail with a warning, or list it as a new fact: leave it out, and give the author a reason that rests on the log or canon instead. Say nothing about mistakes elsewhere in the prep, such as in where or how the handout changes hands: this is not a continuity check.
 
 ## 2. Settle the request
 
-You need two things: what kind of document it is, and who wrote it or what it is for. If the request or the brief gives them, go on and choose the rest yourself. A request that names only a place or a session, such as "a handout for the mill", gives neither. Ask, even if the prep mentions a handout: you may offer that one as a choice.
+You need two things: what kind of document it is, and who wrote it or what it is for. If the request or the brief gives them, go on and choose the rest yourself. A request that names only a place or a session, such as "a handout for the mill", gives neither. Ask, even if the prep mentions a handout: you may offer that one as a choice. A request such as "a wanted notice for a stolen boat" gives both, so write it.
 
-If not, ask at most three questions, in one message, and nothing that the notes answer. Choose from: what kind of document, who wrote it, what the players should learn or do because of it, and when they get it. Count each question mark as one question. Say that "you decide" is a fine answer. Then stop and wait.
+If not, ask these, leaving out any that the notes or the request answer, and add no others:
+
+1. What is the document, and who wrote it? (Offer two or three examples from the notes, as a statement.)
+2. What should the players learn or do because of it?
+3. When do they get it?
+
+Three question marks is the most the message may hold. Say that "you decide" is a fine answer. Then stop and wait.
 
 ## 3. Make the author check
 
@@ -54,7 +62,7 @@ Settle these before you write a word of the document. Keep the list to yourself:
 
 - **Who writes, to whom, and why now.** What do they want from the reader? How do they write: schooled or not, rushed or careful, proud or afraid?
 - **When and where.** The date comes after everything the document mentions and before the players get it, with time for it to travel. Do the arithmetic from the timeline in the notes. If a date is planned that cannot be right, change it.
-- **What they know:** what they saw, did, or were told. For each fact from the notes, ask who was there and who was told. A deal, a talk or a promise is known only to those who took part in it. If the notes say that nobody saw it or that nobody was told, the author does not know it. If the notes do not show how the author could know something, leave it out. Never invent a witness or a report to get it in.
+- **What they know:** what they saw, did, or were told. For each fact from the notes, ask who was there and who was told. A deal, a talk or a promise is known only to those who took part in it: if the party agreed something with one person, another person does not know. If the notes say that nobody saw it or that nobody was told, the author does not know it. If the notes do not show how the author could know something, leave it out. Never invent a witness or a report to get it in.
 - **What they get wrong or lie about.** Only on purpose, and listed for the GM. A mistake that nobody planned is a contradiction.
 - **What they can't know,** although the notes tell you.
 - **What they know but would not write.** An author who is part of a held-back secret writes as if it did not exist. Knowing a secret is no reason to hint at it.
@@ -85,8 +93,15 @@ Go through the player text one sentence at a time.
 2. **Current state:** is every person, place and object as the notes leave it on the document's date?
 3. **Time:** does the date work for everything mentioned? Do the arithmetic again.
 4. **Setting rules:** does anything break a limit the notes set?
-5. **Prep:** does it use a detail that only prep gives, outside the brief? Cut it.
-6. **New facts:** does this sentence say something about a person, place, group, object or event that the notes do not say, or bring in a new one? Every yes goes under "New facts this adds to your canon", including facts about the author, what the author did, and what an existing person said or did to them. These small ones are the most often missed. Listing one too many is better than one too few.
+5. **Prep:** search the log and canon for each fact in the sentence. If the only place that has it is prep outside the brief, cut it.
+6. **New facts:** write the list now, from the text and not from memory. For each sentence, name every person, place, group, object and event in it, and ask what the sentence says about each that the log and canon do not. Every answer is one line under "New facts this adds to your canon". The most often missed are:
+   - what someone was seen doing, how often, or with whom
+   - numbers, opening hours, payments, and who else was there
+   - what the reader did, or was told before
+   - how a place is reached, or when
+   - what the author feels, regrets or has done
+
+   Something on the hold-back list is not a new fact. Listing one too many is better than one too few.
 7. **Lead and gap:** are both in the player text, where the players can see them?
 8. **Sources:** open each place you cite and confirm that it says what you use it for, under that heading. A source that only mentions the same person or place is not enough.
 
