@@ -18,8 +18,8 @@ Open AI skills for tabletop RPG game masters, following the [Agent Skills specif
 ## Scripts
 
 - Never let the model do math that a script can do.
-- Scripts are written in TypeScript and shipped as bundled `.mjs` files with no runtime dependencies.
-- Don't add TypeScript tooling until a skill needs it. There is none yet.
+- A script in a skill is Python 3.9 or later, with only the standard library and no build step. Some apps refuse a skill that contains `.mjs` files.
+- No skill here has a script yet. The first one that does brings its tests, in `tests/`, and a CI job that runs them.
 
 ## Content
 
