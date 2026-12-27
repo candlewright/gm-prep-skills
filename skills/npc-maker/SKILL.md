@@ -44,7 +44,7 @@ Which source to believe:
 
 1. The latest state in the session log wins, even where canon still describes an earlier one.
 2. Canon comes next.
-3. **Prep comes last, played or not.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not use a detail that only prep gives, in a concept or a write-up, even with a warning. If you notice problems in the prep, leave them out of the reply: this is not a continuity check.
+3. **Prep comes last, for a past session as for a coming one.** It is a plan and not a record of play: nothing in it has happened unless the session log says so, and it may be wrong. Do not use a detail that only prep gives, in a concept or a write-up, even with a warning. If you notice problems in the prep, leave them out of the reply: this is not a continuity check.
 
 A file titled "(proposal)" is not canon. Use it only to avoid reusing its names.
 
