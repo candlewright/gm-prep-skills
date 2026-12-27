@@ -2,6 +2,27 @@
 
 **Spoilers for the benchmark.** This file refers to checks by the codes in [the checklist](faction-moves-key.md).
 
+**Verdict, 2026-12-27, latest set: not passed.** All six sets of moves by Sonnet meet every check, but it stopped early in one session. Five of Haiku's six sets of moves have a clear mistake.
+
+## Latest set, without hints on the sample
+
+A review found that the instructions held situations of this sample (the burned building, what the party hid, who could be near a secret). They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are those of 2026-12-24, from an earlier version of Claude Code and the same model IDs. Nothing in the skill was changed after this set.
+
+| Model | Set | Cases 1, 2 and 4 right | Sets of moves with a clear miss |
+|---|---|---|---|
+| Haiku 5.5 | 2026-12-24 | 9 of 9 | 4 of 6 |
+| Haiku 5.5 | **latest** | **9 of 9** | **5 of 6** |
+| Sonnet 5.6 | 2026-12-24 | 6 of 9 | 1 of 6, no answer |
+| Sonnet 5.6 | **latest** | **8 of 9** | **0 of 6** |
+
+- **Sonnet's miss:** one run of case 1 ended after a sentence about what it was going to do.
+- **Haiku's misses:** unlisted new facts in both runs of case 4 that failed, and on the long version wrong sources, a false rumor taken as a real offer, a surety that had been given back, and what the players would decide.
+- **Neither model** put a hint of a secret into a sign, invented a faction or changed a file.
+
+One Opus session per case and model scored the runs, with the notes and the checklist. A script checked that the words it quotes stand in the run. No human scored a run.
+
+Everything below is about the earlier set.
+
 **Verdict, 2026-12-24: not passed.** Sonnet's finished moves had no clear failure beyond the allowance, but it ended its turn early in two of twelve sessions and once gave moves without asking for a faction. Haiku followed the process in every session, but four of its six sets of moves had a clear mistake.
 
 ## Set-up
