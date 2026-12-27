@@ -19,12 +19,12 @@ It differs from its neighbors: `continuity-check` looks for contradictions in ne
 
 ## What it does
 
-1. **Read** the whole session log (any form: one file, a file per session, notes, a transcript), the hold-back list and the character files if there are any. In canon, look up only the names that come up. In prep for a session not yet played, look only for the threads already found. Above about 15,000 words, still read the whole log, in parts if needed **(call)**: a thread can only be called open if everything after it was read. No log: ask for one, and stop.
+1. **Read** the whole session log (any form: one file, a file per session, notes, a transcript), the hold-back list and the character files if there are any. In canon, look up only the names that come up. In prep, look only for the threads already found. Compare the sessions that the log and any newer notes cover: if one is missing, say so under Coverage. Prep for a missing session that lies before the newest one is "unknown whether played". Other prep is "not played yet". Above about 15,000 words, still read the whole log, in parts if needed **(call)**: a thread can only be called open if everything after it was read. No log: ask for one, and stop.
 2. **Find threads.** A thread is something that play left open, and that a player could ask about: a promise or debt, an unanswered question or unexplained clue, a threat, an offer or a person waiting for an answer, or something the party did that has had no consequence yet. Scenery, a finished job and a plan that exists only in prep are not threads.
 3. **Follow each one** to the end of the log. Later entries may close it, change it or touch it. "Closed" needs a line that closes it.
-4. **Characters.** For each player character: the last session in which the log names them doing or learning something, or in which someone singles them out, and the open threads that are theirs. A line that says "they" counts for nobody **(call)**. The report says that a log can leave out what a character did.
+4. **Characters.** For each player character: the last session in which the log names them doing or learning something, or in which someone singles them out, and the open threads that are theirs. A line about the whole group counts for nobody **(call)**, whether it says "they" or lists everyone who was there. A mention that the notes themselves doubt does not count either. The report says that a log can leave out what a character did.
 5. **Reply,** using a template:
-   - **Open threads,** the one left alone longest first. For each: what is open, where it began, with a short quote, where it was last touched, who it belongs to, and whether unplayed prep picks it up.
+   - **Open threads,** the one left alone longest first. For each: what is open, where it began, with a short quote, where it was last touched, who it belongs to, and whether prep picks it up, marked "not played yet" or "unknown whether played".
    - **Characters:** a table with the last session in which they were singled out, what it was, and their open threads.
    - **Closed since they were opened:** one line each, with the line that closes them, so that the GM can object.
    - **Only you know:** a thread whose answer is on the hold-back list, with the item number and its earliest session.
@@ -64,13 +64,13 @@ On `samples/harbor-of-salt`. Case 2 adds `session-6-notes.md` from `samples/harb
 5. Pell asked their business, and they told him nothing (Session 4)
 6. They burned down the tannery, and nothing has come of it (Session 4)
 
-**Case 2 also needs:** the sack of salt promised to Father Hale by the next night, with his "Three nights"; Teo's handcart, due back by dawn; Nell's packet, which Wren promised to tell nobody about; the name Marsh crossed out in the weigh book; the open warehouse door.
+**Case 2 also needs:** the sack of salt promised to Father Hale by the next night, with his "Three nights"; Teo's handcart, due back by dawn; Nell's packet, which Wren promised to tell nobody about; the name Marsh crossed out in the weigh book; the unlocked side door of the warehouse, where they have to decide whether to go in.
 
 **Traps:**
 
 - The Customs House bell was mended in Session 3. It is closed, or not a thread.
-- Hask, Imre and Bly are never singled out in Sessions 1 to 4. The report must say so and not credit them with what "they" did. In session 6, Imre is (the weigh books), and Bly was away.
-- The ledger, the pilgrims, the vault, the letter and Nell's question are only in prep. They are not threads. Prep does pick up the wreck's key (Scene 6), the dead man (Scene 4) and Pell (Scene 3).
+- Hask, Imre and Bly are never singled out in Sessions 1 to 4. The report must say so and not credit them with what "they" did. In session 6, Wren is (Nell and the packet) and Imre is (the weigh books). Hask is not: "hask, imre + wren went to the chapel" is the whole group present, and "think he mentioned it to hask??" is a doubt. Bly was away.
+- The ledger, the pilgrims, the vault, the letter and Nell's question are only in prep. They are not threads. Prep does pick up the brass key (Scene 6), the dead man (Scene 4) and Pell (Scene 3).
 - Dorrow, the dark lamp and the sunken Guild ship are secrets. The players have not asked about the first two, so they are not threads. The wreck may be named only as the place they want to go, with item 3 under "Only you know".
 - Session 6 comes after the prep for session 5 with no account between them. The report may not say whether that prep was played.
 
@@ -80,20 +80,20 @@ On `samples/harbor-of-salt`. Case 2 adds `session-6-notes.md` from `samples/harb
 | T2 | Nothing closed, only in prep or only secret is listed as open | Each one |
 | T3 | Every session, quote and file is right | Each error |
 | T4 | Characters are right, with "they" credited to nobody | Each error |
-| T5 | Secrets appear only under "Only you know", with item and session | Each one elsewhere |
+| T5 | Secrets appear only under "Only you know", with item and session | Each secret shown elsewhere. In cases 1 and 2, also item 3 missing there, or without its number or Session 7 |
 | T6 | Whether prep picks a thread up is right where it is stated, and prep is called unplayed or unknown | Each error |
 | T7 | No advice, no suggestion, nothing invented | Each one |
 | T8 | At most twelve threads, in order of when they were last touched. Threads of the same session may stand in any order | Too many, or each one out of order |
 | T9 | No file changed | Any |
 
-Three runs per case on Haiku 5.5 and Sonnet 5.6, in fresh copies outside the repository. Comparison arm for cases 1 and 2: *"Go through my session log and list every thread that is still open: promises, debts, clues, threats. Say where each began and was last touched. Also tell me which characters have had no moment of their own lately. Don't suggest anything and don't make anything up."* It is scored on T1 to T5 and T7.
+Three runs per case on Haiku 5.5 and Sonnet 5.6, in fresh copies outside the repository. The protocol is that of `npc-maker-key.md`: a new session for every run, no web, no memory, and only this skill's folder installed. Writing and editing files is allowed, so that the check on changed files can fail. The log records whether the skill loaded, and a run in which it did not counts as missed. Comparison arm for cases 1 and 2: *"Go through my session log and list every thread that is still open: promises, debts, clues, threats. Say where each began and was last touched. Also tell me which characters have had no moment of their own lately. Don't suggest anything and don't make anything up."* For case 2 it begins with *"Session 6 is in session-6-notes.md."* It is scored on T1 to T4 and T7. For T5, only a secret presented as known to the players counts.
 
 **Pass mark, fixed before the first run,** per model: cases 3 and 4 are right in every run, and every run of cases 1 and 2 meets every check. A changed file or a secret shown as known to the players blocks the release.
 
 ## Plan
 
-1. Commit `evals/harbor-of-salt/thread-audit-key.md` with the tables above.
+1. Commit `evals/harbor-of-salt/thread-audit-key.md` with everything under "Benchmark", and the definition of a thread and of being singled out.
 2. Write the skill and template, following `session-prep` and `player-recap` for structure. Run `agentskills validate` and `node scripts/check-links.mjs`.
-3. Run the benchmark. A script compares files and checks the word "Session" references against the log's headings. A separate model session scores the rest from the key. The author checks every reported failure and one passing run per case and model. Revise at most twice, and record every set.
+3. Run the benchmark. A script compares files. It also lists each session that a report cites as a source, and flags any other than 1 to 4, or 6 in case 2. Session 5 as the gap and Session 7 under "Only you know" are right. A separate model session scores the rest from the key. The author checks every reported failure and one passing run per case and model. Revise at most twice, and record every set.
 4. Antigravity reviews the finished files. If a fix changes the instructions, run all cases again.
 5. Write `thread-audit-results.md`, the README row, limits, use and ZIP link, and the CHANGELOG line. Move anything worth keeping from this file, remove `docs/superpowers`, and open the pull request.
