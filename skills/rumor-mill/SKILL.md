@@ -1,6 +1,6 @@
 ---
 name: rumor-mill
-description: Turns a tabletop RPG campaign's own notes into six rumors that the players could hear in town, each with a speaker who could know it and words to say aloud. For the game master, a table says which are true, exaggerated or biased, what is really so, and where each leads. Never uses secrets or plans that have not been played. Use when a game master asks for rumors, gossip, tavern talk, "what are people saying in town" or what one person would tell the party. Works with any game system. Not for making NPCs or factions, planning a session, or inventing new plot.
+description: Turns a tabletop RPG campaign's own notes into six rumors that the players could hear in town, each with a speaker who could know it and words to say aloud. For the game master, a table says which are true, exaggerated or biased, what is really so, and where each leads. Never uses secrets or plans that have not been played. Use whenever a game master asks for rumors, gossip or tavern talk, also without notes, as in "what rumors are going around town?", "give me six rumors", "what are people saying?" or what one person would tell the party. Works with any game system. Not for making NPCs or factions, planning a session, or inventing new plot.
 license: MIT
 metadata:
   version: "0.1.0"
@@ -52,7 +52,7 @@ Six rumors, **each from a different line in the notes.** If the notes support fe
 | Kind | What it does | Limit |
 |---|---|---|
 | **True** | Says what the notes say, in the speaker's words | Nothing added |
-| **Exaggerated** | Makes the same fact bigger: size, number, drama | No new person, place, object or event |
+| **Exaggerated** | Makes the same fact bigger than the notes do: size, number, drama. Saying the same in stronger words is not enough: that is a true one | No new person, place, object or event |
 | **Biased** | Gives the same fact the blame or motive that this speaker would give it | The notes show why this speaker thinks so |
 
 - **For a place:** at least one of each kind, and at least three rumors that lead to something in the notes that the party can go to, see or ask about.
@@ -68,14 +68,15 @@ If the GM names someone who can't speak, is dead or is away, say so in the first
 
 1. **From:** open the line it rests on. Does it say what your table says?
 2. **Heard:** how did this speaker come to know it? If only the party knows, cut it.
-3. **Secrets:** compare it with every item on the hold-back list. Would a player who heard it start to suspect the item, or look at that person or thing in a new way? Then choose another fact.
-4. **Now:** is it still so after the last session? A bridge that was rebuilt stands.
-5. **Kind:** does a "true" rumor add anything? Does an exaggerated one bring in something new? Who gets the blame in a biased one, and which line shows the speaker's reason?
-6. **New facts:** list each thing that a rumor or a speaker states and the notes don't, and that the table does not mark as untrue. Often missed: where a person is or works, what they own or usually do, when something happened, and what somebody saw. A plain role is not a new fact.
-7. **Length:** count the words of the longest ones with a tool if you can, without creating a file.
+3. **Prep:** does it echo something that only prep gives, such as an accusation, a fear or a visitor? Then cut it, also as a biased hint.
+4. **Secrets:** compare it with every item on the hold-back list. Would a player who heard it start to suspect the item, or look at that person or thing in a new way? Then choose another fact.
+5. **Now:** is it still so after the last session? A bridge that was rebuilt stands.
+6. **Kind:** does a "true" rumor add anything? Which words of an exaggerated one go beyond the notes, and do they bring in something new? Who gets the blame in a biased one, and which line shows the speaker's reason?
+7. **New facts:** list each thing that a rumor or a speaker states and the notes don't, and that the table does not mark as untrue. Often missed: where a person is or works, what they own or usually do, when something happened, what somebody saw or was told, and a building or part of one that the notes don't mention. A plain role is not a new fact.
+8. **Length:** count the words of the longest ones with a tool if you can, without creating a file.
 
 Replace what fails.
 
 ## 5. Reply
 
-Use [the output template](references/output-template.md). Add nothing after it.
+Open [the output template](references/output-template.md) and fill it in. The reply starts with its title "# Rumors" and has the parts "Say these" and "For you". Add nothing before or after it.

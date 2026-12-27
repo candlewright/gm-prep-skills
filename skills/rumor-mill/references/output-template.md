@@ -13,7 +13,7 @@
 
 | # | Kind | What is true | From | Leads to |
 |---|---|---|---|---|
-| 1 | <True, Exaggerated or Biased> | <what the notes say. For a biased one, also why this speaker says it> | <file>, <heading> | <a person, place or thing in the notes, or "nothing"> |
+| 1 | <True, Exaggerated or Biased> | <what the notes say. For an exaggerated one, also what goes too far. For a biased one, also why this speaker says it> | <file>, <the heading that the line stands under> | <a person, place or thing in the notes, or "nothing"> |
 
 **New facts:** <each thing a rumor or speaker adds, or "None">
 
@@ -24,7 +24,7 @@
 
 - **Say these** holds only what players may hear: no labels, no numbers of hold-back items, no hints that a rumor is false.
 - **Fewer than six:** say in one line above the table how many the notes support.
-- **Kept out:** leave it out if no rumor comes near an item.
+- **Kept out:** state it as a fact, without telling the GM what to do. Leave it out if no rumor comes near an item.
 
 ## Example
 
