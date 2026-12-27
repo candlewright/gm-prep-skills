@@ -4,6 +4,10 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## Unreleased
 
+### Added
+
+- A second test campaign, made from the openly licensed notes of Aspirant and kept under CC BY-SA 4.0 in its own folders, with the results of all nine skills on it. No skill was changed because of them.
+
 ### Changed
 
 - `continuity-check`, `npc-maker` and `faction-moves`: instructions that described situations of the Harbor of Salt sample were made general, and all their benchmarks were run again. The latest set of `continuity-check` meets its pass mark on both models. `npc-maker` and `faction-moves` did about as well as before on Sonnet, and slightly worse on Haiku.

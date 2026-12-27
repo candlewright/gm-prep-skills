@@ -19,7 +19,7 @@ Three runs per skill and model. "Clear misses" counts the runs with at least one
 | handout-writer | 3 of 3, or 0 | 3 of 3 | Haiku: an exact day for the peace that the notes don't give, new facts that are not listed, and Jock at a feast that he never came to |
 | faction-moves | 2 of 3, or 1 | 3 of 3 | Details that only the prep has. Haiku also: the war treated as still running, a faction acting on what only the party knows, wrong sources, new facts that are not listed |
 | thread-audit | 3 of 3, or 1 | 3 of 3 | Haiku leaves out the vampires and the guilds in every run. It also overlooks that the prep picks up the stolen relic, in two runs, and gets characters' last sessions wrong in one. One run of Sonnet gives advice on the prep |
-| session-wrapup | 2 of 3 | 1 of 3 | Sonnet: entries of 309 and 314 words in runs 2 and 3, where 300 are allowed, and no doubt raised in run 3. Haiku: six questions and a missing event in run 1 |
+| session-wrapup | 2 of 3 | 1 of 3 | Sonnet: entries of 309 and 314 words in runs 2 and 3, where 300 are allowed, and no doubt raised in run 3. Haiku: six questions, and the impling lord left out, in run 1 |
 | session-prep | 3 of 3 | 3 of 3 | Too long, see below. One run of Haiku turns around who urges the elders to march |
 
 **"Or"** gives the count without two points on which the log is unclear or the check is strict:
