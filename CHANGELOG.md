@@ -2,7 +2,9 @@
 
 Notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## Unreleased
+## 0.2.0 - 2026-12-27
+
+Four new skills. All nine are early drafts, and none has passed its own benchmark on both tested models yet.
 
 ### Added
 
