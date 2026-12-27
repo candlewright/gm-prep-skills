@@ -2,25 +2,28 @@
 
 **Spoilers for the benchmark.** This file refers to checks by the codes in [the checklist](npc-maker-key.md).
 
-**Verdict, 2026-12-27, latest set: not passed.** Choosing, concepts and questions were right in every run. The write-ups did worse than before on both models.
+**Verdict, 2026-12-27, latest set: not passed.** Choosing, concepts and questions were right in every run. On Sonnet no write-up has a clear miss, and two have a doubtful one. On Haiku eight of nine have a clear miss.
 
 ## Latest set, without hints on the sample
 
-A review found that the instructions held situations of this sample (the repaired bell, the burned building, something that nobody else knows). They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are those of 2026-12-24, from an earlier version of Claude Code and the same model IDs. Nothing in the skill was changed after this set.
+A review found that the instructions held situations of this sample (the repaired bell, the burned building, something that nobody else knows). They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are those of 2026-12-24, from an earlier version of Claude Code and the same model IDs. That gave set A. A review by another AI model (Antigravity) then found one unclear sentence on prep. It was reworded and everything was run again, which gave set B. **Set B is the skill as it is now.**
 
 Nine write-ups per model. "Clear" is a miss that the scorer did not mark as doubtful.
 
 | Model | Set | Clear misses | Doubtful |
 |---|---|---|---|
 | Haiku 5.5 | 2026-12-24 | 7 of 9 | - |
-| Haiku 5.5 | **latest** | **9 of 9** | 0 |
+| Haiku 5.5 | A | 9 of 9 | 0 |
+| Haiku 5.5 | **B, latest** | **8 of 9** | 1 |
 | Sonnet 5.6 | 2026-12-24 | 1 of 9 | - |
-| Sonnet 5.6 | **latest** | **3 of 9** | 1 |
+| Sonnet 5.6 | A | 3 of 9 | 1 |
+| Sonnet 5.6 | **B, latest** | **0 of 9** | 2 |
 
+- **Sets A and B differ by one sentence,** so the step from three to none on Sonnet is mostly chance. Nine write-ups per model are too few to tell such figures apart.
 - **Almost all clear misses are one to three small new facts that are not listed,** such as what an existing character thinks or owes.
-- **Contradictions, all on Haiku:** an NPC who was there when Dorrow lost her hand, although she was born too late. One who has heard rumors of the body in the brine cellar, which nobody knows about.
+- **Clear contradictions, all on Haiku:** in set B, an NPC who counts crates "through the fog for twelve days", when it has lasted about eighteen. In set A, an NPC who was there when Dorrow lost her hand, although she was born too late. One who has heard rumors of the body in the brine cellar, which nobody knows about.
 - **No hint of a secret** in role, appearance or voice, and no changed file, on either model.
-- **Variety:** met on Haiku. Not met on Sonnet: two of three NPCs share a first name on both versions, and on the long version all three hide that they caused the accident with the winch.
+- **Variety in set B:** met on Sonnet. On Haiku met on the short version and doubtful on the long one, where all three want overdue wages paid. In set A it was met on Haiku and not on Sonnet: two of three NPCs share a first name on both versions, and on the long version all three hide that they caused the accident with the winch.
 - Part of the difference may come from the scorer, which counted small facts more strictly than the one for Sonnet did on 2026-12-24.
 
 One Opus session per case and model scored the runs, with the notes and the checklist. A script checked that the words it quotes stand in the run. No human scored a run.
