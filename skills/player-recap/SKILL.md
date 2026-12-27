@@ -58,7 +58,7 @@ If it happened in front of the group, the group saw all of it, including what st
 
 - what one character, or only part of the group, did or learned without the others
 - what is unsure
-- each clash, with both sides: "the notes say paid, Session 6 says owed". To find them, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it.
+- each clash, with both sides: "canon says that the bridge is down, the account has them cross it". To find them, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it.
 - each secret or GM remark that did not come out, also one made after the game ended
 
 ## 4. Write the players' text
@@ -72,7 +72,7 @@ If it happened in front of the group, the group saw all of it, including what st
 
 **Catch-up.** At most 150 words. "You" is only ever the absent player's character. Look at who the account says was there:
 
-- **The account leaves the character out:** "the others" or their names did everything, never "you". "The others promised him a sack", not "you promised".
+- **The account leaves the character out:** "the others" or their names did everything, never "you". "The others freed the miller", not "you freed".
 - **The account shows the character there,** or tells what the whole group did while the character was part of it: "you and the others".
 
 1. What changed for their character, as the very first sentence, before the scene in which it happened. If the account shows nothing, leave this out.
@@ -82,7 +82,7 @@ If it happened in front of the group, the group saw all of it, including what st
 For both:
 
 - **There is no minimum.** A quiet session gets a short text. Never add to fill it.
-- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that", not "secretly". No sentence that sums up the day. A promise is still a promise, not something done: "you promised him a room", not "he has a room". "Nobody has seen her, or they won't say" keeps both halves.
+- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that", not "secretly". No sentence that sums up the day. A promise is still a promise, not something done: "you agreed to mend the roof", not "the roof is mended". "The dog ran off, or was taken" keeps both halves.
 - **Never say or guess what an absent character was doing,** not even "you stayed behind". If the account shows them acting, say what they did, and tell the GM so.
 - No labels that only the GM uses, such as hold-back numbers or scene numbers. No game terms.
 - No advice and no list of options.
