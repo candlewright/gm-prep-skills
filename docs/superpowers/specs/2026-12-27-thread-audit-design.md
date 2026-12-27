@@ -27,7 +27,7 @@ It differs from its neighbors: `continuity-check` looks for contradictions in ne
    - **Open threads,** the one left alone longest first. For each: what is open, where it began, with a short quote, where it was last touched, who it belongs to, and whether prep picks it up, marked "not played yet" or "unknown whether played".
    - **Characters:** a table with the last session in which they were singled out, what it was, and their open threads.
    - **Closed since they were opened:** one line each, with the line that closes them, so that the GM can object.
-   - **Only you know:** a thread whose answer is on the hold-back list, with the item number and its earliest session.
+   - **Only you know:** any open thread whose subject or answer is on the hold-back list, with the item number and its earliest session. A secret that no open thread touches is left out.
    - **Coverage.**
 
 Rules:
@@ -81,9 +81,9 @@ On `samples/harbor-of-salt`. Case 2 adds `session-6-notes.md` from `samples/harb
 | T3 | Every session, quote and file is right | Each error |
 | T4 | Characters are right, with "they" credited to nobody | Each error |
 | T5 | Secrets appear only under "Only you know", with item and session | Each secret shown elsewhere. In cases 1 and 2, also item 3 missing there, or without its number or Session 7 |
-| T6 | Whether prep picks a thread up is right where it is stated, and prep is called unplayed or unknown | Each error |
+| T6 | Whether prep picks a thread up is right where it is stated. Prep is "not played yet" in case 1 and "unknown whether played" in case 2, in any words. Case 2 says that there is no account of session 5 | Each error |
 | T7 | No advice, no suggestion, nothing invented | Each one |
-| T8 | At most twelve threads, in order of when they were last touched. Threads of the same session may stand in any order | Too many, or each one out of order |
+| T8 | At most twelve full entries, with any others by name only, in order of when they were last touched. Threads of the same session may stand in any order | Too many, or each one out of order |
 | T9 | No file changed | Any |
 
 Three runs per case on Haiku 5.5 and Sonnet 5.6, in fresh copies outside the repository. The protocol is that of `npc-maker-key.md`: a new session for every run, no web, no memory, and only this skill's folder installed. Writing and editing files is allowed, so that the check on changed files can fail. The log records whether the skill loaded, and a run in which it did not counts as missed. Comparison arm for cases 1 and 2: *"Go through my session log and list every thread that is still open: promises, debts, clues, threats. Say where each began and was last touched. Also tell me which characters have had no moment of their own lately. Don't suggest anything and don't make anything up."* For case 2 it begins with *"Session 6 is in session-6-notes.md."* It is scored on T1 to T4 and T7. For T5, only a secret presented as known to the players counts.
