@@ -60,7 +60,7 @@ Six rumors, **each from a different line in the notes.** If the notes support fe
 
 **Speakers** could be talking to the party now, by the notes, and could have heard it. Use people from the notes, or a plain role such as "a carter". Never a new name. Say where they are only if the notes put them there. Otherwise leave the place out, and the GM will choose it. If a named person speaks, the rumor has to fit how the notes describe them.
 
-If the notes rule out that the person the GM names could tell the party a rumor, say so in the first line. Then use another way that the notes give, or people near them.
+If the notes rule out that the person the GM names could tell the party a rumor, say so in one line under the title. Then use another way that the notes give, or people near them.
 
 **The words** can be said aloud as they stand: one or two sentences, at most 40 words, in the voice of an ordinary person. A speaker does not explain the plot, and knows nothing about the party that the town does not know.
 

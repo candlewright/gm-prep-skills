@@ -191,7 +191,7 @@ For talk in the tavern, ask:
 ## Say these
 
 1. **Tam, at the inn:** "Stone, the new bridge. The league built it after the flood took the old one."
-2. **A carter:** "That flood came over the church roof, I tell you. Over the roof!"
+2. **A carter:** "The water in the inn stood higher than my head, I tell you. Higher than my head!"
 ```
 
 A table below them tells you which one is true.
@@ -227,7 +227,7 @@ Say "make it printable" and it saves the player text, and nothing else, as a pag
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
 - `player-recap` can only keep out what your notes show to be secret or private. It can shade a detail differently from your account, more often on smaller models, so read the text before you send it. It sends nothing itself.
 - `thread-audit` finds only what your log says. It can overlook a thread or give one the wrong session, in most reports on smaller models, and it has not been tried on a long log.
-- `rumor-mill` can label a rumor wrongly, use one line of your notes twice, or quote a habit that makes players look at someone with a secret. Smaller models do so in about half of the lists, so read them before you use them.
+- `rumor-mill` can label a rumor wrongly, use one line of your notes twice, or quote a habit that makes players look at someone with a secret. Smaller models do so in most lists, so read them before you use them.
 - `handout-writer` proposes new material. It can let an author know something they shouldn't, or miss a new fact in its list, more often on smaller models, so read the text before your players do. Say "handout" in your request, or your agent may not load the skill. It makes no pictures or maps, and all its printed pages look alike.
 - `continuity-check`, `session-prep` and `thread-audit` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
