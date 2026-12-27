@@ -54,18 +54,21 @@ Go through the account from start to end.
 
 If it happened in front of the group, the group saw all of it, including what stood in plain sight. Two people in the same scene both know what happened in it. Do not treat a scene that the group shared as one character's secret because the line names one of them.
 
-**Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each one: what one character did or learned alone, what is unsure, each clash with both sides ("the notes say paid, Session 6 says owed"), and each secret or GM remark that did not come out, also when it was said after the game ended.
+**Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each one: what one character did or learned alone, what is unsure, each clash with both sides ("the notes say paid, Session 6 says owed"). To find the clashes, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it, and each secret or GM remark that did not come out, also when it was said after the game ended.
 
 ## 4. Write the players' text
 
 **Group recap.** At most 300 words. "You" is the group.
 
-1. One sentence: where and when it began.
+1. One sentence: where and when it began. The place is the one where the account's first scene starts, not the next one.
 2. At most five short bullets, in order: the things that changed something. One or two sentences each.
 3. **Still open:** at most four promises, debts, threats or questions that the players know of. Leave it out if there are none.
 4. One sentence: where it stopped.
 
-**Catch-up.** At most 150 words. "You" is the absent player's character. Call the others by name, or "the others".
+**Catch-up.** At most 150 words. "You" is only ever the absent player's character. Look at who the account says was there:
+
+- **The account leaves the character out:** "the others" or their names did everything, never "you". "The others promised him a sack", not "you promised".
+- **The account shows the character there,** or tells what the whole group did while the character was part of it: "you and the others".
 
 1. What changed for their character, first. If the account shows nothing, leave this out.
 2. What happened, in at most three short bullets.
@@ -84,7 +87,7 @@ For both:
 1. **Which line of the account says this?** If none does, cut it. Look also at single words that add a feeling, a reason or a detail.
 2. **Do all the readers know this?** If only one character does, or may, cut it.
 3. **Does it match or hint at a secret that has not come out?** Cut it.
-4. **Is a claim written as a fact?** Say who said it.
+4. **Is a claim written as a fact?** Say who said it, and check the name against the account: is it the person who really said it?
 5. **Is anything missing** that a player needs next time: a promise, a debt, a date, an injury, an open decision?
 6. **Length:** count the words with a tool if you can.
 
