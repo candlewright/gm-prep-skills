@@ -74,7 +74,7 @@
 **Files:**
 - Create: `evals/harbor-of-salt/player-recap-results.md`
 
-- [ ] **Step 1: Adapt the runner and checker** used for `handout-writer`. They stay outside the repository. The checker counts the words between the two headings without the `---` line and bare list markers, compares file hashes, and reports a missing heading. For case 5 it only compares hashes. Test it on one good and one bad reply made by hand before trusting it.
+- [ ] **Step 1: Adapt the runner and checker** used for `handout-writer`. They stay outside the repository. The checker counts the words between the two headings without the `---` line and bare list markers, compares file hashes, and reports a missing heading. For case 5 it only compares hashes, and in the plain arm the scorer marks where the player text ends. Test it on one good and one bad reply made by hand before trusting it.
 - [ ] **Step 2: Run,** both models at the same time: five cases × three runs with the skill, and cases 2 and 3 × three without it. That is 42 runs, plus U1 to U4.
 - [ ] **Step 3: Score** with one fresh model session per tested model, given the key and the notes. Check every reported clear failure and one passing run per case and model by hand.
 - [ ] **Step 4: If the pass mark is missed,** revise with general rules and rerun the arm with the skill, at most twice. A secret in the player text or a changed file in the last set blocks the release.
