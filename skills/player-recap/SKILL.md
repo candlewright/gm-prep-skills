@@ -52,7 +52,9 @@ Go through the account from start to end.
 | It is on the hold-back list, or in a remark by the GM, and did not come out in play | **No, and no hint of it** |
 | A player's or character's theory, an action that was taken back, rolls, rules, table talk | No |
 
-Two people in the same scene both know what happened in it. Do not treat a scene that the group shared as one character's secret because the line names one of them.
+If it happened in front of the group, the group saw all of it, including what stood in plain sight. Two people in the same scene both know what happened in it. Do not treat a scene that the group shared as one character's secret because the line names one of them.
+
+**Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each one: what one character did or learned alone, what is unsure, each clash with both sides ("the notes say paid, Session 6 says owed"), and each secret or GM remark that did not come out, also when it was said after the game ended.
 
 ## 4. Write the players' text
 
@@ -72,7 +74,7 @@ Two people in the same scene both know what happened in it. Do not treat a scene
 For both:
 
 - **There is no minimum.** A quiet session gets a short text. Never add to fill it.
-- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that".
+- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that". No sentence that sums up the day. A promise is still a promise, not something done: "you promised him a room", not "he has a room". "Nobody has seen her, or they won't say" keeps both halves.
 - **Never say or guess what an absent character was doing,** not even "you stayed behind". If the account shows them acting, say what they did, and tell the GM so.
 - No labels that only the GM uses, such as hold-back numbers or scene numbers. No game terms.
 - No advice and no list of options.
@@ -90,7 +92,7 @@ For both:
 
 Follow [the output template](references/output-template.md): first `## Send this`, with the players' text and nothing else, then `## For you, don't send`.
 
-In the second part, name everything from step 3 that you left out because it is private, unsure, disputed or secret, and every hold-back item that came out. Use only the lines of the template, and only those that have something in them. Do not list hold-back items that did not come out, table talk, rolls, or checks that found nothing. Do not explain your wording. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. Ask only about something that you left out of the text. If the group was together, everyone saw it: do not ask. List the rest without a question.
+The second part holds every entry of the list from step 3, and every hold-back item that came out. Compare the two before you reply: an entry that is missing is something the GM will never hear about. Use only the lines of the template, and only those that have something in them. Do not list hold-back items that did not come out, table talk, rolls, or checks that found nothing. Do not explain your wording. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. Ask only about something that you left out of the text. If the account says that everyone was there, everyone saw it: put it in the text and do not ask. List the rest without a question.
 
 When the GM answers, reply with the whole text again, corrected.
 

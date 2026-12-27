@@ -14,7 +14,8 @@
 **Left out, your call:**
 1. <what, and why it is unclear. A question that a few words can answer.>
 
-**Kept out:** <what one character did or learned alone, or a secret or plan that was in the account>
+**Clash:** <both sides, each with its file or session>
+**Kept out:** <what one character did or learned alone, or a secret or plan that was in the account, a GM remark after the game included>
 **From your hold-back list:** item <number> came out in this session.
 **<Character> acts in the account:** <what they did while their player was away>
 **Not checked:** there was no hold-back list to check against.
