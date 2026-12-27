@@ -7,7 +7,8 @@
 
 ## Open threads
 
-1. **<What is open, as the players know it>**
+1. **<The matter, as the players know it>**
+   - **Open:** <what is still to come: the question, payment, decision or consequence>
    - **Began:** <session>: "<short exact quote>" (<file>)
    - **Last touched:** <session>
    - **Whose:** <character, or "the whole group">
@@ -20,7 +21,7 @@ Also open: <names only, if there are more than twelve>
 | Character | Last singled out | What it was | Their open threads |
 |---|---|---|---|
 
-A log can leave out what a character did, so ask your players too.
+A log can leave out what a character did.
 
 ## Closed since they were opened
 
@@ -59,15 +60,18 @@ The hold-back list says: "4. Tam's son is hiding at the mill. Not before Session
 ## Open threads
 
 1. **Tam's silver spoon, borrowed for the toll**
+   - **Open:** Tam wants it back
    - **Began:** Session 8: "Tam at the inn wants it back." (log.md)
    - **Last touched:** Session 8
    - **Whose:** the whole group
    - **In prep:** Scene 2 (prep-11.md), not played yet
 2. **The warm stove at the mill, where nobody is said to have been**
+   - **Open:** who lit it
    - **Began:** Session 9: "The stove was warm" (log.md)
    - **Last touched:** Session 9
    - **Whose:** the whole group
-3. **Mirel's question about the loft, which Jonas did not answer**
+3. **Mirel's question about the loft**
+   - **Open:** an answer from Jonas
    - **Began:** Session 10: "he changed the subject" (log.md)
    - **Last touched:** Session 10
    - **Whose:** Jonas
@@ -80,7 +84,7 @@ The hold-back list says: "4. Tam's son is hiding at the mill. Not before Session
 | Rook | Session 9 | Fell through the rotten stair | none of their own |
 | Jonas | Session 10 | Mirel asked him about the loft | 3 |
 
-A log can leave out what a character did, so ask your players too.
+A log can leave out what a character did.
 
 ## Closed since they were opened
 

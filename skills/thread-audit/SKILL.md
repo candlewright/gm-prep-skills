@@ -49,7 +49,9 @@ Go through the log line by line. A **thread** is something that play left open a
 - something the party did, hid or broke that has had no consequence yet
 - a choice that the last session stopped on
 
-**Not a thread:** scenery, a finished job, something only in prep, and a secret that the players have had no sign of. If something looked odd to the GM alone, it is not a thread.
+**One matter per thread.** A debt and the thing left as security for it are two matters if that thing raises a question of its own, such as what it is for. Each thread has to have an **Open** line that says what is still to come: an answer, a payment, a decision, a consequence. If you can't write that line from the log, it is not a thread.
+
+**Not a thread:** scenery, a finished job, an explanation, something that somebody said or wrote down without wanting anything, something only in prep, and a secret that the players have had no sign of. If something looked odd to the GM alone, it is not a thread.
 
 Follow each one to the end of the log. Later entries may touch it, change it or close it. **Closed** needs a line that closes it: something that was broken, and later mended, is closed.
 
@@ -69,10 +71,13 @@ If a character is never singled out, write "never in the log". Do not soften it 
 
 1. **Every session, quote and file:** compare it with the line itself. Copy quotes exactly.
 2. **Still open?** For each thread, look at everything after it once more.
-3. **Missing?** Go through the log one last time, and ask of each line: did this leave something open? Small ones count: a borrowed thing, a deadline, a question they did not answer.
+3. **Missing?** Go through the log one last time, and ask of each line: did this leave something open? Small ones count: a borrowed thing, a deadline, a question they did not answer, and every object that they found and cannot explain, even if they gave it away.
 4. **Secrets:** nothing outside "Only you know" may say or hint at anything from the hold-back list. Describe each thread as the players know it.
 5. **"Only you know":** compare every hold-back item with every open thread. If the item is about the same place, person or thing, it belongs there.
-6. **Advice or guesses?** Cut them.
+6. **Characters:** for each line in the table, were others there who are not in it? If it lists everybody present, it counts for nobody. The last column holds the number of every thread that has this character's name under "Whose".
+7. **Prep:** find the words in the scene that deal with the open matter itself. If there are none, take the line out.
+8. **Order:** read the "Last touched" lines from top to bottom. The sessions may only rise.
+9. **Advice or guesses?** Cut them. Describe people and things in the log's own words: a man in a miller's apron is not "the miller".
 
 ## 5. Reply
 
