@@ -82,4 +82,4 @@ Use [the output template](references/output-template.md).
 - **Last touched** is the last session in which the log mentions it. Give the session, and never a count such as "three sessions ago".
 - **At most twelve** full entries. If there are more, give the ones left alone longest in full and list the rest by name.
 - **If the GM asked about one character or thread,** report only that. Leave out every other thread, also those of the whole group. The character table has one row, for that character.
-- **In prep** is the scene, the file and the label. Do not retell the scene.
+- **In prep** is the scene, the file and the label. Do not retell the scene. It counts only if the scene deals with the thread itself. The same person or place appearing in it is not enough.
