@@ -54,7 +54,12 @@ Go through the account from start to end.
 
 If it happened in front of the group, the group saw all of it, including what stood in plain sight. Two people in the same scene both know what happened in it. Do not treat a scene that the group shared as one character's secret because the line names one of them.
 
-**Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each one: what one character did or learned alone, what is unsure, each clash with both sides ("the notes say paid, Session 6 says owed"). To find the clashes, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it, and each secret or GM remark that did not come out, also when it was said after the game ended.
+**Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each of these:
+
+- what one character did or learned alone
+- what is unsure
+- each clash, with both sides: "the notes say paid, Session 6 says owed". To find them, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it.
+- each secret or GM remark that did not come out, also one made after the game ended
 
 ## 4. Write the players' text
 
