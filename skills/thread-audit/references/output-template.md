@@ -11,7 +11,7 @@
    - **Open:** <what is still to come: the question, payment, decision or consequence>
    - **Began:** <session>: "<short exact quote>" (<file>)
    - **Last touched:** <session>
-   - **Whose:** <character, or "the whole group">
+   - **Whose:** <character or characters, or "the whole group">
    - **In prep:** <scene and file>, <not played yet | unknown whether played>
 
 Also open: <names only, if there are more than twelve>
@@ -96,5 +96,6 @@ A log can leave out what a character did.
 
 ## Coverage
 
-- **Read in full:** log.md, hold-back.md, prep-11.md
+- **Read in full:** log.md, hold-back.md
+- **Searched only:** prep-11.md, for the open threads
 ```

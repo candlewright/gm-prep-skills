@@ -212,7 +212,7 @@ Say "make it printable" and it saves the player text, and nothing else, as a pag
 - `faction-moves` works on one faction at a time and never creates one. It can still get a detail wrong or use something that only your prep says, more often on smaller models. If it stops after saying that it is working on the moves, tell it to go on.
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
 - `player-recap` can only keep out what your notes show to be secret or private. It can shade a detail differently from your account, more often on smaller models, so read the text before you send it. It sends nothing itself.
-- `thread-audit` finds only what your log says. It can overlook a small thread or give one the wrong session, more often on smaller models, and it has not been tried on a long log.
+- `thread-audit` finds only what your log says. It can overlook a thread or give one the wrong session, more often on smaller models, and it has not been tried on a long log.
 - `handout-writer` proposes new material. It can let an author know something they shouldn't, or miss a new fact in its list, more often on smaller models, so read the text before your players do. Say "handout" in your request, or your agent may not load the skill. It makes no pictures or maps, and all its printed pages look alike.
 - `continuity-check`, `session-prep` and `thread-audit` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
