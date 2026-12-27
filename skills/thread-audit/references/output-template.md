@@ -20,6 +20,7 @@ Also open: <names only, if there are more than twelve>
 
 | Character | Last singled out | What it was | Their open threads |
 |---|---|---|---|
+| <character> | <session, or "never in the log"> | <what they did, or who picked them out> | <numbers of the threads, or "none of their own"> |
 
 A log can leave out what a character did.
 

@@ -76,7 +76,7 @@ If a character is never singled out, write "never in the log". Do not soften it 
 3. **Missing?** Go through the log one last time, and ask of each line: did this leave something open? Small ones count.
 4. **Secrets:** nothing outside "Only you know" may say or hint at anything from the hold-back list. Describe each thread as the players know it.
 5. **"Only you know":** compare every hold-back item with every open thread. If the item is about the same place, person or thing, it belongs there.
-6. **Characters:** for each line in the table, were others there who are not in it? If it lists everybody present, it counts for nobody. The last column holds the number of every thread that has this character's name under "Whose".
+6. **Characters:** for each line in the table, were others there who are not in it? If it lists everybody present, it counts for nobody. The last column lists the numbers of the threads that have this character's name under "Whose", such as "2, 5". It is not a count.
 7. **Last touched and prep:** find the words in that session, and in that scene, that deal with the open matter itself. The same person or creature doing something else is not enough. If prep has none, take the line out.
 8. **Order:** read the "Last touched" lines from top to bottom. The sessions may only rise.
 9. **Advice or guesses?** Cut them. Describe people and things in the log's own words, and don't conclude who somebody is.
