@@ -8,6 +8,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 - `handout-writer` skill, draft (0.1.0): writes a letter, notice, ledger page or other document for the players, using only what its author could know, with separate notes for the GM. Can turn the text into a page to print. Its checklist and first results are in `evals/harbor-of-salt/`.
 - `player-recap` skill, draft (0.1.0): writes a recap for the players, or a catch-up for one player who was away, without secrets or private knowledge, and lists for the GM what it left out. Its checklist and first results are in `evals/harbor-of-salt/`.
+- `thread-audit` skill, draft (0.1.0): lists what the session log left open, with a source for every line, and which characters have not had a moment of their own lately. Its checklist and first results are in `evals/harbor-of-salt/`.
 
 ## 0.1.0 - 2026-12-24
 
