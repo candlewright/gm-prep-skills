@@ -22,6 +22,8 @@ Ask, and stop, only if there is no account of any session (no log, notes or tran
 
 ## 1. Read
 
+List the folder first. If the GM names one file, such as the notes of the newest session, that file is an addition: the older log, the hold-back list, canon and prep next to it are still part of the audit.
+
 - **The session log and any newer session notes:** all of it, to the last line, in parts if it is long. A thread is open only if nothing after it closed it.
 - **The hold-back list** (secrets, and when each may come out), and the list of player characters: all of it.
 - **Canon:** only the names that come up.
@@ -79,4 +81,5 @@ Use [the output template](references/output-template.md).
 - **Order:** by the session in which a thread was last touched, the oldest first.
 - **Last touched** is the last session in which the log mentions it. Give the session, and never a count such as "three sessions ago".
 - **At most twelve** full entries. If there are more, give the ones left alone longest in full and list the rest by name.
-- If the GM asked about one character or thread, report only that, with the same sections as far as they apply.
+- **If the GM asked about one character or thread,** report only that. Leave out every other thread, also those of the whole group. The character table has one row, for that character.
+- **In prep** is the scene, the file and the label. Do not retell the scene.
