@@ -33,7 +33,7 @@ Three rumors from an invented campaign. The log of Session 9 says that the flood
 ```markdown
 ## Say these
 
-1. **Tam, at the inn:** "Stone, the new bridge. The league paid for all of it."
+1. **Tam, at the inn:** "Stone, the new bridge. The league built it after the flood took the old one."
 2. **A carter at the gate:** "That flood came over the church roof, I tell you. Over the roof!"
 3. **Mirel, at the ferry:** "Bridges fall down. Ask yourself who gets rich each time the league builds one."
 
@@ -41,13 +41,13 @@ Three rumors from an invented campaign. The log of Session 9 says that the flood
 
 | # | Kind | What is true | From | Leads to |
 |---|---|---|---|---|
-| 1 | True | The league rebuilt the bridge in stone | log.md, Session 9 | The mill bridge |
+| 1 | True | The flood took the bridge, and the league rebuilt it in stone | log.md, Session 9 | The mill bridge |
 | 2 | Exaggerated | The flood took the bridge. Nothing says that it reached the church | log.md, Session 9 | Nothing |
 | 3 | Biased | The league rebuilt it, and nothing says that it gained by the flood. Mirel lost half her trade to the bridge | canon.md, People | The millers' league |
 
 **New facts:** None.
 
-**Kept out:** Who opened the sluice, because only Rook knows. Why the mill's lights are out touches item 4, not before Session 12.
+**Kept out:** Who opened the sluice, because only Rook knows. Anything about who is at the mill touches item 4, not before Session 12.
 
 **Coverage:** log.md, canon.md and hold-back.md, in full.
 ```
