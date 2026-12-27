@@ -7,7 +7,7 @@
 
 ## Say these
 
-1. **<Speaker, where>:** "<one or two sentences>"
+1. **<Speaker>:** "<one or two sentences>"
 
 ## For you
 
@@ -23,6 +23,7 @@
 ```
 
 - **Say these** holds only what players may hear: no labels, no numbers of hold-back items, no hints that a rumor is false.
+- **Speaker:** add a place only if the notes put this person there, as in the example, where they say that Tam keeps the inn and Mirel runs the ferry.
 - **Fewer than six:** say in one line above the table how many the notes support.
 - **Kept out:** state it as a fact, without telling the GM what to do. Leave it out if no rumor comes near an item.
 
@@ -34,7 +35,7 @@ Three rumors from an invented campaign. The log of Session 9 says that the flood
 ## Say these
 
 1. **Tam, at the inn:** "Stone, the new bridge. The league built it after the flood took the old one."
-2. **A carter at the gate:** "That flood came over the church roof, I tell you. Over the roof!"
+2. **A carter:** "That flood came over the church roof, I tell you. Over the roof!"
 3. **Mirel, at the ferry:** "Bridges fall down. Ask yourself who gets rich each time the league builds one."
 
 ## For you
