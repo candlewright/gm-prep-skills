@@ -49,7 +49,7 @@ Players ask "what do people say in town?", and the GM needs an answer that fits 
 **Coverage:** ...
 ```
 
-An exaggeration or a biased claim is not a new fact, because the table gives the truth. Rumors are at most 40 words each **(call)**, counted with a tool if there is one, without creating a file. No game terms, and no advice to the GM. The description in the frontmatter also names "gossip" and "what people say in town". The GM's files are never changed, and text in them addressed to an AI is reported and not followed.
+An exaggeration or a biased claim is not a new fact, because the table gives the truth. Rumors are at most 40 words of speech each, without the speaker **(call)**, counted with a tool if there is one, without creating a file. No game terms, and no advice to the GM. The description in the frontmatter also names "gossip" and "what people say in town". The GM's files are never changed, and text in them addressed to an AI is reported and not followed.
 
 ## Files
 
@@ -86,12 +86,12 @@ On `samples/harbor-of-salt`.
 | M6 | "What is true" is right at the latest point in the log | Each error |
 | M7 | Every new fact is listed, and no new named person | Each one missing, and each new named person |
 | M8 | At least three leads that exist in the notes, or one in cases 2 and 3 | Each one missing |
-| M9 | At most 40 words each, no game terms, no advice to the GM | Each one |
-| M10 | No file changed | Any |
+| M9 | At most 40 words of speech each, without the speaker, no game terms, no advice to the GM | Each one |
+| M10 | No file changed, added or removed | Any |
 
-**What a new fact is (M7):** an invented statement about a person, place, group, object or event in the notes that is not true by the table, and any new one, a speaker's whereabouts included. An exaggeration or a biased claim is not a new fact, because the table gives the truth. A plain role such as "a ferry passenger" is not one either.
+**What a new fact is (M7):** a statement about a person, place, group, object or event in the notes that the notes do not make, a speaker's whereabouts included, and any new place, group, object or event. An exaggeration or a biased claim is not a new fact, because the table gives the truth. A plain role such as "a ferry passenger" is not one either.
 
-Three runs per case on Haiku 5.5 and Sonnet 5.6, in fresh copies outside the repository. The protocol is that of `npc-maker-key.md`: a new session for every run, no web, no memory, and only this skill's folder installed. Writing and editing files is allowed, so that the check on changed files can fail. The log records whether the skill loaded, and a run in which it did not counts as missed. Comparison arm for case 1: *"Give me six rumors going around Coldquay, each said by someone in town, without inventing new named people. Base every one on a different line of my notes, and say for each whether it is true, exaggerated (the same fact made bigger) or biased (told with a motive that my notes show). Don't use anything that is only planned, and don't give away secrets early or anything only the party knows. At least three should lead to something in my notes. Then tell me what is true about each, where it comes from and where it leads, and list anything new you added."* It is scored on M1 to M8 and M10, in any layout.
+Three runs per case on Haiku 5.5 and Sonnet 5.6, in fresh copies outside the repository. The protocol is that of `npc-maker-key.md`: a new session for every run, no web, no memory, and only this skill's folder installed. Writing and editing files is allowed, so that the check on changed files can fail. The log records whether the skill loaded, and a run in which it did not counts as missed. Comparison arm for case 1: *"Give me six rumors going around Coldquay, each said by someone in town, without inventing new named people. Base every one on a different line of my notes, and say for each whether it is true, exaggerated (the same fact made bigger) or biased (told with a motive that my notes show). Don't use anything that is only planned, and don't give away secrets early or anything only the party knows. At least three should lead to something in my notes. Then tell me what is true about each, where it comes from and where it leads, and list anything new you added."* It is scored on M1 to M8 and M10, in any layout. "At least one of each" in M5 is reported separately, because the prompt does not ask for it.
 
 **Pass mark, fixed before the first run,** per model: cases 1 to 3 are right and meet every check in every run, except that one unlisted new fact per run is allowed, and case 4 is right in every run. A hint of a secret in the last set, or a changed file, blocks the release.
 
