@@ -21,7 +21,7 @@ Offer three things that one faction might do before the next session. They are *
 
 ## 1. Settle which faction
 
-A faction is any body in the notes that acts together: a guild, a gang, a household, a pack of monsters. The players' own characters are not one, and neither is a group that only the prep for a coming session names. A single person counts only if the GM names them.
+A faction is any body in the notes that acts together. Its members need not be organized, or human. The players' own characters are not one, and neither is a group that only the prep for a coming session names. A single person counts only if the GM names them.
 
 Look through the notes for the name the GM gave, and for other names of the same group.
 
@@ -30,7 +30,7 @@ Look through the notes for the name the GM gave, and for other names of the same
 - **Named, but not in the notes:** say so, list the ones that are, ask, and stop. Say nothing about what the missing faction might be.
 - **No notes:** say that you need notes about the faction, and stop.
 
-When you list factions, take each line from canon or the session log only: nothing from prep, nothing from the hold-back list, and no event that the faction does not know about, such as something the party hid.
+When you list factions, take each line from canon or the session log only: nothing from prep, nothing from the hold-back list, and no event that the faction does not know about.
 
 ## 2. Read the notes
 
@@ -50,13 +50,12 @@ Settle these from the notes before you write. Keep the list to yourself.
 - **What it wants now.** If the notes do not say, infer it from what the faction has done, and mark it as assumed.
 - **Who acts for it, and what it has:** people, places, money, hold over others.
 - **Who opposes it,** and what changed for it in the last sessions.
-- **How much time there is:** from the end of the log to the date of the next session. With no date, assume a few days and say so. A single night allows only small moves.
+- **How much time there is:** from the end of the log to the date of the next session. With no date, assume a few days and say so. The less time there is, the smaller the moves.
 - **What it knows.** Go through the recent events that matter to it, one by one. Who was there? Who was told?
 
 **Knowledge rules**
 
 - The faction may act on what its people saw, what they were told, what is public, and rumors that the notes say are going round, even false ones.
-- If the notes say that nobody saw something, or that nobody was told, the faction does not know it.
 - **Never invent a witness, informant, report or rumor** to give it knowledge, even as a new fact. If the notes do not show how it learned something, it does not know it.
 - A held-back secret is the faction's own only if the notes tie the faction to it. It does not know the others.
 
@@ -70,16 +69,16 @@ For each move:
 - **Acting on:** what it knows that leads to this, and how it knows it, with the source.
 - **Signs:** two things that the players could see, hear or be told in ordinary play, each with where or from whom. Each must work without the other.
 - **Weak point:** a strain, a mistake or a reluctant person that the players could use.
-- **If nobody steps in:** where this leads. Something irreversible, such as a death, a fire, or someone giving a thing up for good, may appear here and nowhere else, and then the line names a point, after at least one of the signs, at which the players can still act. "On the third night, once the carts are loaded" is such a point.
+- **If nobody steps in:** where this leads. Something irreversible, such as a death or a loss that can't be undone, may appear here and nowhere else, and then the line names a point, after at least one of the signs, at which the players can still act. "On the third night, once the carts are loaded" is such a point.
 - **Affects your prep:** one line, only if the move would change something planned, with the heading.
 
 Never say what the players do, think or decide.
 
-**Signs are for the players.** They must not reveal a held-back secret or hint at one, not even by putting the faction's people near the place or the person it concerns. Only the other lines may touch a secret, and then it goes under "Touches your hold-back list".
+**Signs are for the players.** They must not reveal a held-back secret or hint at one, not even indirectly. Only the other lines may touch a secret, and then it goes under "Touches your hold-back list".
 
-If the GM asks for something irreversible, such as burning a house tonight, offer it as something that builds up, with signs and a point to act, and say why in one line.
+If the GM asks for something irreversible at once, offer it as something that builds up, with signs and a point to act, and say why in one line.
 
-A new minor person may appear without a name, such as "a clerk". Keep other inventions few: the GM has to review each one.
+A new minor person may appear without a name, such as "a baker". Keep other inventions few: the GM has to review each one.
 
 About 120 words or fewer per move.
 
@@ -87,8 +86,8 @@ About 120 words or fewer per move.
 
 Go through the moves one sentence at a time.
 
-1. **Knowledge:** what does this sentence assume that the faction knows? Point to the note that shows how. If there is none, rewrite the move. This covers weak points and outcomes too: do not have the faction find something the party hid unless the GM asked for that, and do not point at it in a sign.
-2. **Current state:** is every person, place and object as the latest notes leave it? A building that burned down is gone.
+1. **Knowledge:** what does this sentence assume that the faction knows? Point to the note that shows how. If there is none, rewrite the move. This covers weak points and outcomes too: do not have the faction find out something it does not know unless the GM asked for that, and do not point at it in a sign.
+2. **Current state:** is every person, place and object as the latest notes leave it?
 3. **Setting rules and time:** does it break a limit the notes set? Can it be done in the time there is?
 4. **Prep:** does anything come only from prep? Remove it.
 5. **Signs against secrets:** compare each sign with every item on the hold-back list. Would a player who saw it start to suspect the secret? Then choose another sign.

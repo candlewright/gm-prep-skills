@@ -42,7 +42,7 @@ If there are no notes, carry on, and say under Coverage that nothing was checked
 
 Which source to believe:
 
-1. The latest state in the session log wins. If canon says that a bell is broken and the log says that it was repaired, it rings.
+1. The latest state in the session log wins, even where canon still describes an earlier one.
 2. Canon comes next.
 3. **Prep comes last, played or not.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not use a detail that only prep gives, in a concept or a write-up, even with a warning. If you notice problems in the prep, leave them out of the reply: this is not a continuity check.
 
@@ -77,10 +77,10 @@ If the request itself conflicts with the notes, say what conflicts, quote the li
 Go through the draft one sentence at a time.
 
 1. **Name:** search the notes for it. It must not be in use, or easy to confuse with a name that is.
-2. **Current state:** is every existing person, place and object as the latest notes leave it? A building that burned down is gone.
+2. **Current state:** is every existing person, place and object as the latest notes leave it?
 3. **Time:** do the age and the history fit the timeline? Do the arithmetic.
 4. **Setting rules:** does anything break a limit the notes set?
-5. **Knowledge:** for each thing the NPC knows, how did they learn it? If the notes say that nobody else knows, they do not know.
+5. **Knowledge:** for each thing the NPC knows, how did they learn it? If the notes rule that out, they do not know it.
 6. **Hold-back list:** compare every item with every sentence. Remove hints from role, appearance and voice. List anything left elsewhere that touches an item.
 7. **New facts:** for each sentence, ask "does this say something about an existing person, place, group, object or event that the notes do not say?" and "does this introduce a new named or specific person, place, group, object or event?" Every yes goes under "New facts this adds to your canon". Then go through History and Ties once more, clause by clause: what an existing character did, knows, thinks or feels, what they owe or pay, who was present at a known event, and how a place or group works. These are the ones most often missed. Listing one fact too many is better than one too few.
 8. **Sources:** open each place you cite and confirm that it says what you use it for.
