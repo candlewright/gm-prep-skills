@@ -4,7 +4,7 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early drafts.** All eight skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark on both models yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md), [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md), [handout-writer](evals/harbor-of-salt/handout-writer-results.md), [player-recap](evals/harbor-of-salt/player-recap-results.md) and [thread-audit](evals/harbor-of-salt/thread-audit-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
+> **Status: early drafts.** All nine skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark on both models yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md), [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md), [handout-writer](evals/harbor-of-salt/handout-writer-results.md), [player-recap](evals/harbor-of-salt/player-recap-results.md), [thread-audit](evals/harbor-of-salt/thread-audit-results.md) and [rumor-mill](evals/harbor-of-salt/rumor-mill-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
@@ -18,6 +18,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 | [handout-writer](skills/handout-writer/SKILL.md) | Writes a letter, notice, ledger page or other document for your players, with only what its author could know. Gives you separate notes with the lead, the gap and every new fact, then a clean page to print if you want one. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/handout-writer-results.md) |
 | [player-recap](skills/player-recap/SKILL.md) | Writes a short recap that you can send to your players as it is, or a catch-up for one player who missed the session. Leaves out secrets and what only one character knows, and lists those separately for you. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/player-recap-results.md) |
 | [thread-audit](skills/thread-audit/SKILL.md) | Goes through your whole session log and lists what play left open: promises, debts, clues, threats and acts without a consequence, each with where it began and was last touched. Also shows which characters have not had a moment of their own lately. Suggests nothing. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/thread-audit-results.md) |
+| [rumor-mill](skills/rumor-mill/SKILL.md) | Turns your notes into six rumors to say aloud, each from someone who could know it. A table for you says which are true, exaggerated or biased, what is really so, and where each leads. Leaves out secrets and plans. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/rumor-mill-results.md) |
 
 ## Install
 
@@ -40,7 +41,7 @@ If the skills do not run, check in **Settings > Capabilities** that code executi
 
 These take one skill at a time, as a ZIP file. Download the ones you want:
 
-[continuity-check](https://github.com/candlewright/gm-prep-skills/releases/latest/download/continuity-check.zip) · [session-prep](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-prep.zip) · [session-wrapup](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-wrapup.zip) · [npc-maker](https://github.com/candlewright/gm-prep-skills/releases/latest/download/npc-maker.zip) · [faction-moves](https://github.com/candlewright/gm-prep-skills/releases/latest/download/faction-moves.zip) · [handout-writer](https://github.com/candlewright/gm-prep-skills/releases/latest/download/handout-writer.zip) · [player-recap](https://github.com/candlewright/gm-prep-skills/releases/latest/download/player-recap.zip) · [thread-audit](https://github.com/candlewright/gm-prep-skills/releases/latest/download/thread-audit.zip)
+[continuity-check](https://github.com/candlewright/gm-prep-skills/releases/latest/download/continuity-check.zip) · [session-prep](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-prep.zip) · [session-wrapup](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-wrapup.zip) · [npc-maker](https://github.com/candlewright/gm-prep-skills/releases/latest/download/npc-maker.zip) · [faction-moves](https://github.com/candlewright/gm-prep-skills/releases/latest/download/faction-moves.zip) · [handout-writer](https://github.com/candlewright/gm-prep-skills/releases/latest/download/handout-writer.zip) · [player-recap](https://github.com/candlewright/gm-prep-skills/releases/latest/download/player-recap.zip) · [thread-audit](https://github.com/candlewright/gm-prep-skills/releases/latest/download/thread-audit.zip) · [rumor-mill](https://github.com/candlewright/gm-prep-skills/releases/latest/download/rumor-mill.zip)
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
@@ -182,6 +183,19 @@ To see what you have left hanging, ask:
    - **Whose:** the whole group
 ```
 
+For talk in the tavern, ask:
+
+> What rumors are going around the mill town?
+
+```markdown
+## Say these
+
+1. **Tam, at the inn:** "Stone, the new bridge. The league built it after the flood took the old one."
+2. **A carter:** "That flood came over the church roof, I tell you. Over the roof!"
+```
+
+A table below them tells you which one is true.
+
 For something your players can hold, ask:
 
 > Write the note that Oda sends to Tam, as a handout.
@@ -213,12 +227,13 @@ Say "make it printable" and it saves the player text, and nothing else, as a pag
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
 - `player-recap` can only keep out what your notes show to be secret or private. It can shade a detail differently from your account, more often on smaller models, so read the text before you send it. It sends nothing itself.
 - `thread-audit` finds only what your log says. It can overlook a thread or give one the wrong session, in most reports on smaller models, and it has not been tried on a long log.
+- `rumor-mill` can label a rumor wrongly, use one line of your notes twice, or quote a habit that makes players look at someone with a secret. Smaller models do so in about half of the lists, so read them before you use them.
 - `handout-writer` proposes new material. It can let an author know something they shouldn't, or miss a new fact in its list, more often on smaller models, so read the text before your players do. Say "handout" in your request, or your agent may not load the skill. It makes no pictures or maps, and all its printed pages look alike.
 - `continuity-check`, `session-prep` and `thread-audit` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
 ## Privacy and support
 
-- **What it is:** eight sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **What it is:** nine sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
 - **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
 - **What it runs:** a word count of your notes, such as `wc -w`. It writes a file only if you ask it to save something, and then as a new file.
 - **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills/issues/new/choose). Leave out private notes. For a security problem, follow [SECURITY.md](SECURITY.md).
