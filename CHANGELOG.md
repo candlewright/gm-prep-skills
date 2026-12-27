@@ -2,7 +2,9 @@
 
 Notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## Unreleased
+## 0.2.1 - 2026-12-27
+
+No new skills. Three skills lost hints on the sample campaign, and all nine were tested on a second one.
 
 ### Added
 
