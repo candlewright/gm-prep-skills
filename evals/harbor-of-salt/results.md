@@ -2,7 +2,26 @@
 
 **Spoilers for the benchmark.** This file refers to the planted errors by the numbers in [the answer key](answer-key.md).
 
-**Verdict, 2026-12-24: not passed.** The revised skill meets every part of the pass mark except "no bad quotes" on the one configuration that tells the two arms apart (Haiku 5.5, long version).
+**Verdict, 2026-12-27: the latest set meets the pass mark on both models.** It is three runs per version. The set before it had two bad quotes in five runs of Haiku on the long version, so three clean runs don't show that the problem is gone.
+
+**Verdict, 2026-12-24, before the change below: not passed.** The revised skill met every part of the pass mark except "no bad quotes" on the one configuration that tells the two arms apart (Haiku 5.5, long version).
+
+## Latest set, without hints on the sample
+
+A review found that the instructions held situations of this sample: a table with an example for each kind of error, most of them close to the planted ones, and the repaired bell. They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are those of 2026-12-24, from an earlier version of Claude Code and the same model IDs. Nothing in the skill was changed after this set.
+
+| Model | Version | Runs | Found | False alarms | Bad quotes | Fragile clue |
+|---|---|---|---|---|---|---|
+| Sonnet 5.6 | short | 3 | 10.0 | 0 | 0 | 3 of 3 |
+| Sonnet 5.6 | long | 3 | 10.0 | 0 | 0 | 3 of 3 |
+| Haiku 5.5 | short | 3 | 10.0 | 0 | 0 | 3 of 3 |
+| Haiku 5.5 | long | 3 | 9.33 | 0 | 0 | 3 of 3 |
+
+Haiku missed error 2 once and error 9 once, both on the long version. So the examples were not what made the skill work. On Sonnet the plain prompt also finds all ten without false alarms, so there the mark says little.
+
+One Opus session per case and model scored the runs, with the notes and the checklist. A script checked that the words it quotes stand in the run. No human scored a run. A script also compared the quotes with the notes.
+
+Everything below is about the earlier sets.
 
 ## Set-up
 

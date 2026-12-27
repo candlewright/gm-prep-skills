@@ -2,6 +2,12 @@
 
 Notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## Unreleased
+
+### Changed
+
+- `continuity-check`, `npc-maker` and `faction-moves`: instructions that described situations of the Harbor of Salt sample were made general, and all their benchmarks were run again. The latest set of `continuity-check` meets its pass mark on both models. `npc-maker` and `faction-moves` did about as well as before on Sonnet, and slightly worse on Haiku.
+
 ## 0.2.0 - 2026-12-27
 
 Four new skills. All nine are early drafts, and none has passed its own benchmark on both tested models yet.
