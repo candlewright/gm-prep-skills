@@ -244,4 +244,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a skill.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except the second test campaign. The folders `samples/post-calamity`, `samples/post-calamity-session-13` and `evals/post-calamity` are under [CC BY-SA 4.0](samples/post-calamity/LICENSE.md), because they are made from the notes of [Aspirant](https://github.com/bombasticSlacks/Aspirant). The skills use nothing from them.

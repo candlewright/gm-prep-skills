@@ -23,7 +23,7 @@ Open AI skills for tabletop RPG game masters, following the [Agent Skills specif
 
 ## Content
 
-- Never commit copyrighted rulebook or setting text.
+- Never commit copyrighted rulebook or setting text. The one exception is openly licensed material for a benchmark, in a folder of its own with a `LICENSE.md` that gives the license, the credit and the changes. Never quote it in a skill or in any other file.
 - Never commit private campaign notes. The git-ignored `private/` folder is for the maintainer's own.
 
 ## Benchmarks
