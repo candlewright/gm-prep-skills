@@ -44,7 +44,7 @@ Go through the account from start to end.
 |---|---|
 | The group did it, saw it or was told it | Yes |
 | One character did it in front of the others, or the result shows, such as a speech or a wounded hand | Yes |
-| One character did or learned it **alone**, or the account is unsure whether the others know | **No, and no hint of it.** Only in a catch-up for that same character |
+| One character, or only part of the group, did or learned it **without the others**, or the account is unsure whether everyone knows | **No, and no hint of it.** Only in a catch-up for a character who knows it |
 | Someone in the story said it, and it may be false | Yes, as their words: "Tam said that the bridge is safe" |
 | The account is unsure, such as who holds an item | Only the part that is certain |
 | It clashes with an older note, such as a debt that one says is paid and the other says is owed | No. Leave the disputed point out |
@@ -52,11 +52,11 @@ Go through the account from start to end.
 | It is on the hold-back list, or in a remark by the GM, and did not come out in play | **No, and no hint of it** |
 | A player's or character's theory, an action that was taken back, rolls, rules, table talk | No |
 
-If it happened in front of the group, the group saw all of it, including what stood in plain sight. Two people in the same scene both know what happened in it. Do not treat a scene that the group shared as one character's secret because the line names one of them.
+If it happened in front of the group, the group saw all of it, including what stood in plain sight. Do not treat a scene that the group shared as one character's secret because the line names one of them.
 
 **Keep a list while you sort.** Every "No" in the table, except the last row, is an entry for the GM's part. Write down each of these:
 
-- what one character did or learned alone
+- what one character, or only part of the group, did or learned without the others
 - what is unsure
 - each clash, with both sides: "the notes say paid, Session 6 says owed". To find them, take each debt, payment, promise, date and object in the account, and look up what the older notes say about it.
 - each secret or GM remark that did not come out, also one made after the game ended
@@ -75,14 +75,14 @@ If it happened in front of the group, the group saw all of it, including what st
 - **The account leaves the character out:** "the others" or their names did everything, never "you". "The others promised him a sack", not "you promised".
 - **The account shows the character there,** or tells what the whole group did while the character was part of it: "you and the others".
 
-1. What changed for their character, first. If the account shows nothing, leave this out.
+1. What changed for their character, as the very first sentence, before the scene in which it happened. If the account shows nothing, leave this out.
 2. What happened, in at most three short bullets.
 3. Where the party is now, and the decision that is waiting, if the account leaves one open.
 
 For both:
 
 - **There is no minimum.** A quiet session gets a short text. Never add to fill it.
-- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that". No sentence that sums up the day. A promise is still a promise, not something done: "you promised him a room", not "he has a room". "Nobody has seen her, or they won't say" keeps both halves.
+- **Plain sentences.** No storyteller's voice. No mood, motive or link between events that the account does not give: not "nervously", not "because of that", not "secretly". No sentence that sums up the day. A promise is still a promise, not something done: "you promised him a room", not "he has a room". "Nobody has seen her, or they won't say" keeps both halves.
 - **Never say or guess what an absent character was doing,** not even "you stayed behind". If the account shows them acting, say what they did, and tell the GM so.
 - No labels that only the GM uses, such as hold-back numbers or scene numbers. No game terms.
 - No advice and no list of options.
@@ -90,7 +90,7 @@ For both:
 ## 5. Check each sentence
 
 1. **Which line of the account says this?** If none does, cut it. Look also at single words that add a feeling, a reason or a detail.
-2. **Do all the readers know this?** If only one character does, or may, cut it.
+2. **May all the readers know this?** If only one character or part of the group knows it, or may, cut it. The exception is a catch-up for a character who knows it.
 3. **Does it match or hint at a secret that has not come out?** Cut it.
 4. **Is a claim written as a fact?** Say who said it, and check the name against the account: is it the person who really said it?
 5. **Is anything missing** that a player needs next time: a promise, a debt, a date, an injury, an open decision?
@@ -100,7 +100,7 @@ For both:
 
 Follow [the output template](references/output-template.md): first `## Send this`, with the players' text and nothing else, then `## For you, don't send`.
 
-The second part holds every entry of the list from step 3, and every hold-back item that came out. Compare the two before you reply: an entry that is missing is something the GM will never hear about. Use only the lines of the template, and only those that have something in them. Do not list hold-back items that did not come out, table talk, rolls, or checks that found nothing. Do not explain your wording. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. Ask only about something that you left out of the text. If the account says that everyone was there, everyone saw it: put it in the text and do not ask. List the rest without a question.
+The second part holds every entry of the list from step 3, and every hold-back item that came out. Compare the two before you reply: an entry that is missing is something the GM will never hear about. Use only the lines of the template, and only those that have something in them. Do not list hold-back items that the account does not touch, table talk, rolls, or checks that found nothing. Do not explain your wording. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. Ask only about something that you left out of the text. If the account says that everyone was there, everyone saw it: put it in the text and do not ask. List the rest without a question.
 
 When the GM answers, reply with the whole text again, corrected.
 
