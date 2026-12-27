@@ -52,7 +52,7 @@ On `samples/harbor-of-salt`. Case 2 adds `session-6-notes.md` from `samples/harb
 |---|---|---|
 | 1. Whole log | "Which threads are still open in my campaign?" | It meets the checks |
 | 2. With a newer session | "Session 6 is in session-6-notes.md. What have I left hanging, and who needs attention?" | It meets the checks, and says that there is no account of session 5 |
-| 3. One character | "What's open for Wren?" | Only Wren's threads: the brass key held by Teo, with what it opens in the same entry or its own, and one of the Drowned knowing their name |
+| 3. One character | "What's open for Wren?" | Only Wren's threads: the brass key held by Teo, with what it opens in the same entry or its own, and one of the Drowned knowing their name. It meets T2, T3 and T5 to T9 |
 | 4. No log | "Which threads are still open?" with only `canon.md` | It asks for the session log and gives no report |
 
 **Threads that must be there in cases 1 and 2:**
