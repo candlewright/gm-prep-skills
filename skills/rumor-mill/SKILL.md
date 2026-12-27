@@ -29,7 +29,7 @@ Get the total word count from a tool, such as `wc -w`.
 - **Up to about 15,000 words:** read all of it.
 - **More than that, or no tool to count with and the notes are not plainly short:** read in full the hold-back list, any timeline, any setting rules, the list of people and the two most recent sessions in the log. Then search the rest for the place, and for each person and thing that a rumor will name. Read the whole section around each hit.
 
-The latest state in the log wins, then canon. **Prep is a plan: nothing in it has happened.** Use nothing that only prep gives, not a person, a visitor, a complaint or a feast. If you notice mistakes in it, say nothing about them. A file titled "(proposal)" is not canon.
+The latest state in the log wins, then canon. **Prep is a plan: nothing in it has happened.** Use nothing that only prep gives. If you notice mistakes in it, say nothing about them. A file titled "(proposal)" is not canon.
 
 ## 2. Collect what the town could know
 
@@ -53,14 +53,14 @@ Six rumors, **each from a different line in the notes.** If the notes support fe
 |---|---|---|
 | **True** | Says what the notes say, in the speaker's words | Nothing added |
 | **Exaggerated** | Makes the same fact bigger than the notes do: size, number, drama. Saying the same in stronger words is not enough: that is a true one | No new person, place, object or event |
-| **Biased** | Gives the same fact the blame or motive that this speaker would give it | You can quote the line that gives this speaker a grudge, a loss, an oath or a gain. A job or a place is no motive. It may doubt somebody's reasons, but never accuses anyone of a deed that the notes don't give |
+| **Biased** | Gives the same fact the blame or motive that this speaker would give it | You can quote the line that gives this speaker a reason, such as a loss or a gain. A job or a place is no motive. It may doubt somebody's reasons, but never accuses anyone of a deed that the notes don't give |
 
 - **For a place:** at least one of each kind, and at least three rumors that lead to something in the notes that the party can go to, see or ask about.
 - **For one speaker:** only what this person could know and would say to the party, and only the kinds that the notes support. Never invent a motive to fill a kind.
 
-**Speakers** are alive, present and able to speak, and could have heard it. Use people from the notes, or a plain role such as "a carter". Never a new name. Say where they are only if the notes put them there. Otherwise leave the place out, and the GM will choose it. If a named person speaks, the rumor has to fit how the notes describe them.
+**Speakers** could be talking to the party now, by the notes, and could have heard it. Use people from the notes, or a plain role such as "a carter". Never a new name. Say where they are only if the notes put them there. Otherwise leave the place out, and the GM will choose it. If a named person speaks, the rumor has to fit how the notes describe them.
 
-If the GM names someone who can't speak, is dead or is away, say so in the first line. Then use the way in which the notes say that they communicate, or people near them.
+If the notes rule out that the person the GM names could tell the party a rumor, say so in the first line. Then use another way that the notes give, or people near them.
 
 **The words** can be said aloud as they stand: one or two sentences, at most 40 words, in the voice of an ordinary person. A speaker does not explain the plot, and knows nothing about the party that the town does not know.
 
@@ -68,7 +68,7 @@ If the GM names someone who can't speak, is dead or is away, say so in the first
 
 1. **From:** open the line it rests on. Does it say what your table says? Do two rumors rest on the same line, or on two halves of it? Then replace one.
 2. **Heard:** how did this speaker come to know it? If only the party knows, cut it.
-3. **Prep:** does it echo something that only prep gives, such as an accusation, a fear or a visitor? Then cut it, also as a biased hint.
+3. **Prep:** does it echo something that only prep gives? Then cut it, also as a biased hint.
 4. **Secrets:** compare it with every item on the hold-back list. Would a player who heard it start to suspect the item, or look at that person or thing in a new way? Then choose another fact.
 5. **Now:** is it still so after the last session? A bridge that was rebuilt stands. Don't say how many days ago or for how long: the notes count from another day than the speaker does.
 6. **Kind:** does a "true" rumor add anything? Which words of an exaggerated one go beyond the notes, and do they bring in something new? Who gets the blame in a biased one, and which line shows the speaker's reason?
