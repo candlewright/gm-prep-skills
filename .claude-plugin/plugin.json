@@ -1,6 +1,6 @@
 {
   "name": "gm-prep-skills",
-  "description": "Continuity and prep tools for human game masters of any tabletop RPG. Checks notes for contradictions, briefs a session, writes up a session log, recaps it for the players, and proposes NPCs, faction moves and player handouts.",
+  "description": "Continuity and prep tools for human game masters of any tabletop RPG. Checks notes for contradictions, lists open threads, briefs a session, writes up a session log, recaps it for the players, and proposes NPCs, faction moves and player handouts.",
   "author": {
     "name": "Candlewright",
     "url": "https://github.com/candlewright"
