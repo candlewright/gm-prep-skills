@@ -59,7 +59,7 @@ Two people in the same scene both know what happened in it. Do not treat a scene
 **Group recap.** At most 300 words. "You" is the group.
 
 1. One sentence: where and when it began.
-2. At most five short bullets, in order: the things that changed something.
+2. At most five short bullets, in order: the things that changed something. One or two sentences each.
 3. **Still open:** at most four promises, debts, threats or questions that the players know of. Leave it out if there are none.
 4. One sentence: where it stopped.
 
@@ -90,7 +90,7 @@ For both:
 
 Follow [the output template](references/output-template.md): first `## Send this`, with the players' text and nothing else, then `## For you, don't send`.
 
-In the second part, name everything from step 3 that you left out because it is private, unsure, disputed or secret, and every hold-back item that came out. Do not list hold-back items that the account does not touch. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. List the rest without a question.
+In the second part, name everything from step 3 that you left out because it is private, unsure, disputed or secret, and every hold-back item that came out. Use only the lines of the template, and only those that have something in them. Do not list hold-back items that did not come out, table talk, rolls, or checks that found nothing. Do not explain your wording. Ask **at most three questions,** each about one thing that the notes do not answer, the most important first: who knows what, then who has what, then clashes. Ask only about something that you left out of the text. If the group was together, everyone saw it: do not ask. List the rest without a question.
 
 When the GM answers, reply with the whole text again, corrected.
 
