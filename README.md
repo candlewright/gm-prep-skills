@@ -4,7 +4,7 @@
 
 Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every skill here is system-neutral: it works from your own notes, whatever game you run.
 
-> **Status: early drafts.** All six skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark on both models yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md), [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md) and [handout-writer](evals/harbor-of-salt/handout-writer-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
+> **Status: early drafts.** All seven skills have been run against one sample scenario on two models, and their wording was tuned on that same sample. None has passed its own benchmark on both models yet: see the results for [continuity-check](evals/harbor-of-salt/results.md), [session-prep](evals/harbor-of-salt/session-prep-results.md), [npc-maker](evals/harbor-of-salt/npc-maker-results.md), [faction-moves](evals/harbor-of-salt/faction-moves-results.md), [session-wrapup](evals/harbor-of-salt/session-wrapup-results.md), [handout-writer](evals/harbor-of-salt/handout-writer-results.md) and [player-recap](evals/harbor-of-salt/player-recap-results.md), which contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
@@ -16,6 +16,7 @@ Open [Agent Skills](https://agentskills.io) for tabletop RPG game masters. Every
 | [faction-moves](skills/faction-moves/SKILL.md) | Offers three things a faction from your notes might do before the next session, based only on what it could know. Each comes with two signs for the players, a weak point, and what happens if nobody steps in. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/faction-moves-results.md) |
 | [session-wrapup](skills/session-wrapup/SKILL.md) | Turns your notes, a transcript or your memory of a session into a log entry. Shows a draft with up to five questions about what matters later, then the final entry. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/session-wrapup-results.md) |
 | [handout-writer](skills/handout-writer/SKILL.md) | Writes a letter, notice, ledger page or other document for your players, with only what its author could know. Gives you separate notes with the lead, the gap and every new fact, then a clean page to print if you want one. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/handout-writer-results.md) |
+| [player-recap](skills/player-recap/SKILL.md) | Writes a short recap that you can send to your players as it is, or a catch-up for one player who missed the session. Leaves out secrets and what only one character knows, and lists those separately for you. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/player-recap-results.md) |
 
 ## Install
 
@@ -38,7 +39,7 @@ If the skills do not run, check in **Settings > Capabilities** that code executi
 
 These take one skill at a time, as a ZIP file. Download the ones you want:
 
-[continuity-check](https://github.com/candlewright/gm-prep-skills/releases/latest/download/continuity-check.zip) · [session-prep](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-prep.zip) · [session-wrapup](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-wrapup.zip) · [npc-maker](https://github.com/candlewright/gm-prep-skills/releases/latest/download/npc-maker.zip) · [faction-moves](https://github.com/candlewright/gm-prep-skills/releases/latest/download/faction-moves.zip)
+[continuity-check](https://github.com/candlewright/gm-prep-skills/releases/latest/download/continuity-check.zip) · [session-prep](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-prep.zip) · [session-wrapup](https://github.com/candlewright/gm-prep-skills/releases/latest/download/session-wrapup.zip) · [npc-maker](https://github.com/candlewright/gm-prep-skills/releases/latest/download/npc-maker.zip) · [faction-moves](https://github.com/candlewright/gm-prep-skills/releases/latest/download/faction-moves.zip) · [handout-writer](https://github.com/candlewright/gm-prep-skills/releases/latest/download/handout-writer.zip) · [player-recap](https://github.com/candlewright/gm-prep-skills/releases/latest/download/player-recap.zip)
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
@@ -149,6 +150,25 @@ You get a draft of the log entry, and questions about what your notes leave open
 
 Answer what you can, and it gives you the final entry to paste into your log. With no notes at all, it asks you about the session first.
 
+To tell your players what happened, ask:
+
+> Write a recap of last session for my players.
+
+Or, for someone who was away: "Sefa's player missed last night. Catch them up." You get the text to send first, then notes for you:
+
+```markdown
+## Send this
+
+You reached the mill at noon.
+
+- Mirel said that nobody had been there since the flood. The stove was warm.
+- Rook fell through the rotten stair and hurt his knee.
+
+## For you, don't send
+
+**Kept out:** Jonas found a letter in the loft and told no one.
+```
+
 For something your players can hold, ask:
 
 > Write the note that Oda sends to Tam, as a handout.
@@ -178,12 +198,13 @@ Say "make it printable" and it saves the player text, and nothing else, as a pag
 - `npc-maker` proposes new material and does not edit your notes. It can miss a new fact in its list or contradict a detail, more often on smaller models, so read the NPC before you use it. Say "NPC" in your request, or your agent may not load the skill.
 - `faction-moves` works on one faction at a time and never creates one. It can still get a detail wrong or use something that only your prep says, more often on smaller models. If it stops after saying that it is working on the moves, tell it to go on.
 - `session-wrapup` cannot listen to audio: make a transcript first. Reading a photo of handwritten notes has not been tested. It can distort a small detail, so read the entry before you add it to your log.
+- `player-recap` can only keep out what your notes show to be secret or private. It can shade a detail differently from your account, more often on smaller models, so read the text before you send it. It sends nothing itself.
 - `handout-writer` proposes new material. It can let an author know something they shouldn't, or miss a new fact in its list, more often on smaller models, so read the text before your players do. Say "handout" in your request, or your agent may not load the skill. It makes no pictures or maps, and all its printed pages look alike.
 - `continuity-check` and `session-prep` write no content of their own. No skill here judges game rules, balance or writing quality, or runs the game.
 
 ## Privacy and support
 
-- **What it is:** six sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **What it is:** seven sets of written instructions for your AI agent. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
 - **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
 - **What it runs:** a word count of your notes, such as `wc -w`. It writes a file only if you ask it to save something, and then as a new file.
 - **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills/issues/new/choose). Leave out private notes. For a security problem, follow [SECURITY.md](SECURITY.md).
